@@ -1,8 +1,7 @@
 ---
-title: "Joshua 19 KJV | Read the Bible Online"
+title: "Joshua 19"
 linkTitle: "19"
-description: >
-  Read Joshua 19 Online | And the second lot came forth to Simeon, *even* for the tribe of the children of Simeon according to their families: and their inheritance was within the inheritance of the children of Judah...
+description: "Joshua 19 (KJV): And the second lot came forth to Simeon, even for the tribe of the children of Simeon according to their families: and their inheritance was within the inheritance of the children of Judah..."
 weight: 19
 ---
 

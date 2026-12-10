@@ -1,8 +1,7 @@
 ---
-title: "Joshua 1 KJV | Read the Bible Online"
+title: "Joshua 1"
 linkTitle: "1"
-description: >
-  Read Joshua 1 Online | Now after the death of Moses the servant of the LORD it came to pass, that the LORD spake unto Joshua the son of Nun, Moses’ minister, saying...
+description: "Joshua 1 (KJV): Now after the death of Moses the servant of the LORD it came to pass, that the LORD spake unto Joshua the son of Nun, Moses’ minister, saying..."
 weight: 1
 ---
 
