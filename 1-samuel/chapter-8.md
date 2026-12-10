@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 8 KJV | Read the Bible Online"
+title: "1 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 1 Samuel 8 Online | And it came to pass, when Samuel was old, that he made his sons judges over Israel...
+description: "1 Samuel 8 (KJV): And it came to pass, when Samuel was old, that he made his sons judges over Israel..."
 weight: 8
 ---
 

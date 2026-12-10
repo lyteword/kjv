@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 2 KJV | Read the Bible Online"
+title: "1 Samuel 2"
 linkTitle: "2"
-description: >
-  Read 1 Samuel 2 Online | And Hannah prayed, and said, My heart rejoiceth in the LORD, mine horn is exalted in the LORD: my mouth is enlarged over mine enemies; because I rejoice in thy salvation...
+description: "1 Samuel 2 (KJV): And Hannah prayed, and said, My heart rejoiceth in the LORD, mine horn is exalted in the LORD: my mouth is enlarged over mine enemies; because I rejoice in thy salvation..."
 weight: 2
 ---
 
