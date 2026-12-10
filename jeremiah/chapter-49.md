@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 49 KJV | Read the Bible Online"
+title: "Jeremiah 49"
 linkTitle: "49"
-description: >
-  Read Jeremiah 49 Online | Concerning the Ammonites, thus saith the LORD; Hath Israel no sons? hath he no heir? why *then* doth their king inherit Gad, and his people dwell in his cities...
+description: "Jeremiah 49 (KJV): Concerning the Ammonites, thus saith the LORD; Hath Israel no sons? hath he no heir? why then doth their king inherit Gad, and his people dwell in his cities..."
 weight: 49
 ---
 

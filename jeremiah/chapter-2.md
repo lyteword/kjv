@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 2 KJV | Read the Bible Online"
+title: "Jeremiah 2"
 linkTitle: "2"
-description: >
-  Read Jeremiah 2 Online | Moreover the word of the LORD came to me, saying...
+description: "Jeremiah 2 (KJV): Moreover the word of the LORD came to me, saying..."
 weight: 2
 ---
 

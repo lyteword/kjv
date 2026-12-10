@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 38 KJV | Read the Bible Online"
+title: "Jeremiah 38"
 linkTitle: "38"
-description: >
-  Read Jeremiah 38 Online | Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words that Jeremiah had spoken unto all the people, saying...
+description: "Jeremiah 38 (KJV): Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words that Jeremiah had spoken unto all the people, saying..."
 weight: 38
 ---
 

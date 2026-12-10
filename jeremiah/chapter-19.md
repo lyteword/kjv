@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 19 KJV | Read the Bible Online"
+title: "Jeremiah 19"
 linkTitle: "19"
-description: >
-  Read Jeremiah 19 Online | Thus saith the LORD, Go and get a potter’s earthen bottle, and *take* of the ancients of the people, and of the ancients of the priests...
+description: "Jeremiah 19 (KJV): Thus saith the LORD, Go and get a potter’s earthen bottle, and take of the ancients of the people, and of the ancients of the priests..."
 weight: 19
 ---
 

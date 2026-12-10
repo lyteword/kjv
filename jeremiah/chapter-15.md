@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 15 KJV | Read the Bible Online"
+title: "Jeremiah 15"
 linkTitle: "15"
-description: >
-  Read Jeremiah 15 Online | Then said the LORD unto me, Though Moses and Samuel stood before me, *yet* my mind *could* not *be* toward this people: cast *them* out of my sight, and let them go forth...
+description: "Jeremiah 15 (KJV): Then said the LORD unto me, Though Moses and Samuel stood before me, yet my mind could not be toward this people: cast them out of my sight, and let them go forth..."
 weight: 15
 ---
 
