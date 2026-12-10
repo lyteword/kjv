@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 3 KJV | Read the Bible Online"
+title: "1 Kings 3"
 linkTitle: "3"
-description: >
-  Read 1 Kings 3 Online | And Solomon made affinity with Pharaoh king of Egypt, and took Pharaoh’s daughter, and brought her into the city of David, until he had made an end of building his own house, and the house of the LORD, and the wall of Jerusalem round about...
+description: "1 Kings 3 (KJV): And Solomon made affinity with Pharaoh king of Egypt, and took Pharaoh’s daughter, and brought her into the city of David, until he had made an end of building his own house, and the house of the LORD, and the wall of Jerusalem round about..."
 weight: 3
 ---
 
