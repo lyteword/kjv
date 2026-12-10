@@ -1,8 +1,7 @@
 ---
-title: "Ezra 8 KJV | Read the Bible Online"
+title: "Ezra 8"
 linkTitle: "8"
-description: >
-  Read Ezra 8 Online | These *are* now the chief of their fathers, and *this is* the genealogy of them that went up with me from Babylon, in the reign of Artaxerxes the king...
+description: "Ezra 8 (KJV): These are now the chief of their fathers, and this is the genealogy of them that went up with me from Babylon, in the reign of Artaxerxes the king..."
 weight: 8
 ---
 

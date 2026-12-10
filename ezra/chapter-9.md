@@ -1,8 +1,7 @@
 ---
-title: "Ezra 9 KJV | Read the Bible Online"
+title: "Ezra 9"
 linkTitle: "9"
-description: >
-  Read Ezra 9 Online | Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, *doing* according to their abominations, *even* of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites...
+description: "Ezra 9 (KJV): Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites..."
 weight: 9
 ---
 
