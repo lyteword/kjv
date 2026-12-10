@@ -1,8 +1,7 @@
 ---
-title: "Amos 7 KJV | Read the Bible Online"
+title: "Amos 7"
 linkTitle: "7"
-description: >
-  Read Amos 7 Online | Thus hath the Lord GOD shewed unto me; and, behold, he formed grasshoppers in the beginning of the shooting up of the latter growth; and, lo, *it was* the latter growth after the king’s mowings...
+description: "Amos 7 (KJV): Thus hath the Lord GOD shewed unto me; and, behold, he formed grasshoppers in the beginning of the shooting up of the latter growth; and, lo, it was the latter growth after the king’s mowings..."
 weight: 7
 ---
 

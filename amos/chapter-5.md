@@ -1,8 +1,7 @@
 ---
-title: "Amos 5 KJV | Read the Bible Online"
+title: "Amos 5"
 linkTitle: "5"
-description: >
-  Read Amos 5 Online | Hear ye this word which I take up against you, *even* a lamentation, O house of Israel...
+description: "Amos 5 (KJV): Hear ye this word which I take up against you, even a lamentation, O house of Israel..."
 weight: 5
 ---
 

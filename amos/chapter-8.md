@@ -1,8 +1,7 @@
 ---
-title: "Amos 8 KJV | Read the Bible Online"
+title: "Amos 8"
 linkTitle: "8"
-description: >
-  Read Amos 8 Online | Thus hath the Lord GOD shewed unto me: and behold a basket of summer fruit...
+description: "Amos 8 (KJV): Thus hath the Lord GOD shewed unto me: and behold a basket of summer fruit..."
 weight: 8
 ---
 

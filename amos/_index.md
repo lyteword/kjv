@@ -1,22 +1,8 @@
 ---
-title: "Amos KJV | Read the Bible Online"
+title: "Amos"
 linkTitle: "Amos"
+description: "Read Amos in the King James Version (KJV)."
+group: "Old Testament"
 weight: 30
-description: >
-  Read Amos from the King James Version (KJV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Amos
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< card link="./chapter-4" title="Chapter 4" icon="book-open" >}}
-{{< card link="./chapter-5" title="Chapter 5" icon="book-open" >}}
-{{< card link="./chapter-6" title="Chapter 6" icon="book-open" >}}
-{{< card link="./chapter-7" title="Chapter 7" icon="book-open" >}}
-{{< card link="./chapter-8" title="Chapter 8" icon="book-open" >}}
-{{< card link="./chapter-9" title="Chapter 9" icon="book-open" >}}
-{{< /cards >}}
