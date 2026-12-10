@@ -1,8 +1,7 @@
 ---
-title: "Micah 7 KJV | Read the Bible Online"
+title: "Micah 7"
 linkTitle: "7"
-description: >
-  Read Micah 7 Online | Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: *there is* no cluster to eat: my soul desired the firstripe fruit...
+description: "Micah 7 (KJV): Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: there is no cluster to eat: my soul desired the firstripe fruit..."
 weight: 7
 ---
 
