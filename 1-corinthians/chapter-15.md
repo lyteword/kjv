@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 15 KJV | Read the Bible Online"
+title: "1 Corinthians 15"
 linkTitle: "15"
-description: >
-  Read 1 Corinthians 15 Online | Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand...
+description: "1 Corinthians 15 (KJV): Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand..."
 weight: 15
 ---
 
