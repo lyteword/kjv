@@ -1,8 +1,7 @@
 ---
-title: "Job 11 KJV | Read the Bible Online"
+title: "Job 11"
 linkTitle: "11"
-description: >
-  Read Job 11 Online | Then answered Zophar the Naamathite, and said...
+description: "Job 11 (KJV): Then answered Zophar the Naamathite, and said..."
 weight: 11
 ---
 

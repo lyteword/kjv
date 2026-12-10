@@ -1,8 +1,7 @@
 ---
-title: "Job 14 KJV | Read the Bible Online"
+title: "Job 14"
 linkTitle: "14"
-description: >
-  Read Job 14 Online | Man *that is* born of a woman *is* of few days, and full of trouble...
+description: "Job 14 (KJV): Man that is born of a woman is of few days, and full of trouble..."
 weight: 14
 ---
 

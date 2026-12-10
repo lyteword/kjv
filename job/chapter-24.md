@@ -1,8 +1,7 @@
 ---
-title: "Job 24 KJV | Read the Bible Online"
+title: "Job 24"
 linkTitle: "24"
-description: >
-  Read Job 24 Online | Why, seeing times are not hidden from the Almighty, do they that know him not see his days...
+description: "Job 24 (KJV): Why, seeing times are not hidden from the Almighty, do they that know him not see his days..."
 weight: 24
 ---
 

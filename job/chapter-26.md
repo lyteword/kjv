@@ -1,8 +1,7 @@
 ---
-title: "Job 26 KJV | Read the Bible Online"
+title: "Job 26"
 linkTitle: "26"
-description: >
-  Read Job 26 Online | But Job answered and said...
+description: "Job 26 (KJV): But Job answered and said..."
 weight: 26
 ---
 

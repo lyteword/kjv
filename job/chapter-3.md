@@ -1,8 +1,7 @@
 ---
-title: "Job 3 KJV | Read the Bible Online"
+title: "Job 3"
 linkTitle: "3"
-description: >
-  Read Job 3 Online | After this opened Job his mouth, and cursed his day...
+description: "Job 3 (KJV): After this opened Job his mouth, and cursed his day..."
 weight: 3
 ---
 

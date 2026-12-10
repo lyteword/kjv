@@ -1,8 +1,7 @@
 ---
-title: "Job 12 KJV | Read the Bible Online"
+title: "Job 12"
 linkTitle: "12"
-description: >
-  Read Job 12 Online | And Job answered and said...
+description: "Job 12 (KJV): And Job answered and said..."
 weight: 12
 ---
 

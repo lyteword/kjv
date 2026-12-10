@@ -1,8 +1,7 @@
 ---
-title: "Job 22 KJV | Read the Bible Online"
+title: "Job 22"
 linkTitle: "22"
-description: >
-  Read Job 22 Online | Then Eliphaz the Temanite answered and said...
+description: "Job 22 (KJV): Then Eliphaz the Temanite answered and said..."
 weight: 22
 ---
 

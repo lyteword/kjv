@@ -1,8 +1,7 @@
 ---
-title: "Job 10 KJV | Read the Bible Online"
+title: "Job 10"
 linkTitle: "10"
-description: >
-  Read Job 10 Online | My soul is weary of my life; I will leave my complaint upon myself; I will speak in the bitterness of my soul...
+description: "Job 10 (KJV): My soul is weary of my life; I will leave my complaint upon myself; I will speak in the bitterness of my soul..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 6 KJV | Read the Bible Online"
+title: "Job 6"
 linkTitle: "6"
-description: >
-  Read Job 6 Online | But Job answered and said...
+description: "Job 6 (KJV): But Job answered and said..."
 weight: 6
 ---
 

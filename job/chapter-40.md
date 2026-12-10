@@ -1,8 +1,7 @@
 ---
-title: "Job 40 KJV | Read the Bible Online"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Read Job 40 Online | Moreover the LORD answered Job, and said...
+description: "Job 40 (KJV): Moreover the LORD answered Job, and said..."
 weight: 40
 ---
 

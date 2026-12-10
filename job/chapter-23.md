@@ -1,8 +1,7 @@
 ---
-title: "Job 23 KJV | Read the Bible Online"
+title: "Job 23"
 linkTitle: "23"
-description: >
-  Read Job 23 Online | Then Job answered and said...
+description: "Job 23 (KJV): Then Job answered and said..."
 weight: 23
 ---
 

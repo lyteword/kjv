@@ -1,8 +1,7 @@
 ---
-title: "Job 30 KJV | Read the Bible Online"
+title: "Job 30"
 linkTitle: "30"
-description: >
-  Read Job 30 Online | But now *they that are* younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock...
+description: "Job 30 (KJV): But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock..."
 weight: 30
 ---
 
