@@ -1,8 +1,7 @@
 ---
-title: "Colossians 4 KJV | Read the Bible Online"
+title: "Colossians 4"
 linkTitle: "4"
-description: >
-  Read Colossians 4 Online | Masters, give unto *your* servants that which is just and equal; knowing that ye also have a Master in heaven...
+description: "Colossians 4 (KJV): Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven..."
 weight: 4
 ---
 

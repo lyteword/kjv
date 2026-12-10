@@ -1,8 +1,7 @@
 ---
-title: "Colossians 3 KJV | Read the Bible Online"
+title: "Colossians 3"
 linkTitle: "3"
-description: >
-  Read Colossians 3 Online | If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God...
+description: "Colossians 3 (KJV): If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God..."
 weight: 3
 ---
 
