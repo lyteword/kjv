@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 33 KJV | Read the Bible Online"
+title: "Deuteronomy 33"
 linkTitle: "33"
-description: >
-  Read Deuteronomy 33 Online | And this *is* the blessing, wherewith Moses the man of God blessed the children of Israel before his death...
+description: "Deuteronomy 33 (KJV): And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death..."
 weight: 33
 ---
 

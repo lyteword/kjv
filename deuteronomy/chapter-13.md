@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 13 KJV | Read the Bible Online"
+title: "Deuteronomy 13"
 linkTitle: "13"
-description: >
-  Read Deuteronomy 13 Online | If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder...
+description: "Deuteronomy 13 (KJV): If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder..."
 weight: 13
 ---
 

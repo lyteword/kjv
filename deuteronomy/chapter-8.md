@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 8 KJV | Read the Bible Online"
+title: "Deuteronomy 8"
 linkTitle: "8"
-description: >
-  Read Deuteronomy 8 Online | All the commandments which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which the LORD sware unto your fathers...
+description: "Deuteronomy 8 (KJV): All the commandments which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which the LORD sware unto your fathers..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 16 KJV | Read the Bible Online"
+title: "Deuteronomy 16"
 linkTitle: "16"
-description: >
-  Read Deuteronomy 16 Online | Observe the month of Abib, and keep the passover unto the LORD thy God: for in the month of Abib the LORD thy God brought thee forth out of Egypt by night...
+description: "Deuteronomy 16 (KJV): Observe the month of Abib, and keep the passover unto the LORD thy God: for in the month of Abib the LORD thy God brought thee forth out of Egypt by night..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 31 KJV | Read the Bible Online"
+title: "Deuteronomy 31"
 linkTitle: "31"
-description: >
-  Read Deuteronomy 31 Online | And Moses went and spake these words unto all Israel...
+description: "Deuteronomy 31 (KJV): And Moses went and spake these words unto all Israel..."
 weight: 31
 ---
 

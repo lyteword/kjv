@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 25 KJV | Read the Bible Online"
+title: "Deuteronomy 25"
 linkTitle: "25"
-description: >
-  Read Deuteronomy 25 Online | If there be a controversy between men, and they come unto judgment, that *the judges* may judge them; then they shall justify the righteous, and condemn the wicked...
+description: "Deuteronomy 25 (KJV): If there be a controversy between men, and they come unto judgment, that the judges may judge them; then they shall justify the righteous, and condemn the wicked..."
 weight: 25
 ---
 
