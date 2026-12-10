@@ -1,8 +1,7 @@
 ---
-title: "John 9 KJV | Read the Bible Online"
+title: "John 9"
 linkTitle: "9"
-description: >
-  Read John 9 Online | And as *Jesus* passed by, he saw a man which was blind from *his* birth...
+description: "John 9 (KJV): And as Jesus passed by, he saw a man which was blind from his birth..."
 weight: 9
 ---
 

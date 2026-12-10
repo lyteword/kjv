@@ -1,8 +1,7 @@
 ---
-title: "John 7 KJV | Read the Bible Online"
+title: "John 7"
 linkTitle: "7"
-description: >
-  Read John 7 Online | After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him...
+description: "John 7 (KJV): After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him..."
 weight: 7
 ---
 

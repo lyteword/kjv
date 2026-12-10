@@ -1,8 +1,7 @@
 ---
-title: "John 16 KJV | Read the Bible Online"
+title: "John 16"
 linkTitle: "16"
-description: >
-  Read John 16 Online | These things have I spoken unto you, that ye should not be offended...
+description: "John 16 (KJV): These things have I spoken unto you, that ye should not be offended..."
 weight: 16
 ---
 

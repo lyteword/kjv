@@ -1,8 +1,7 @@
 ---
-title: "John 5 KJV | Read the Bible Online"
+title: "John 5"
 linkTitle: "5"
-description: >
-  Read John 5 Online | After this there was a feast of the Jews; and Jesus went up to Jerusalem...
+description: "John 5 (KJV): After this there was a feast of the Jews; and Jesus went up to Jerusalem..."
 weight: 5
 ---
 
