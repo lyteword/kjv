@@ -1,8 +1,7 @@
 ---
-title: "James 3 KJV | Read the Bible Online"
+title: "James 3"
 linkTitle: "3"
-description: >
-  Read James 3 Online | My brethren, be not many masters, knowing that we shall receive the greater condemnation...
+description: "James 3 (KJV): My brethren, be not many masters, knowing that we shall receive the greater condemnation..."
 weight: 3
 ---
 
