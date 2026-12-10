@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 12 KJV | Read the Bible Online"
+title: "2 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 2 Corinthians 12 Online | It is not expedient for me doubtless to glory. I will come to visions and revelations of the Lord...
+description: "2 Corinthians 12 (KJV): It is not expedient for me doubtless to glory. I will come to visions and revelations of the Lord..."
 weight: 12
 ---
 

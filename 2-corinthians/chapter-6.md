@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 6 KJV | Read the Bible Online"
+title: "2 Corinthians 6"
 linkTitle: "6"
-description: >
-  Read 2 Corinthians 6 Online | We then, *as* workers together *with him*, beseech *you* also that ye receive not the grace of God in vain...
+description: "2 Corinthians 6 (KJV): We then, as workers together with him, beseech you also that ye receive not the grace of God in vain..."
 weight: 6
 ---
 

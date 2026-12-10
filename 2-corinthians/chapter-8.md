@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 8 KJV | Read the Bible Online"
+title: "2 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 2 Corinthians 8 Online | Moreover, brethren, we do you to wit of the grace of God bestowed on the churches of Macedonia...
+description: "2 Corinthians 8 (KJV): Moreover, brethren, we do you to wit of the grace of God bestowed on the churches of Macedonia..."
 weight: 8
 ---
 
