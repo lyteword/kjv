@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 5 KJV | Read the Bible Online"
+title: "Lamentations 5"
 linkTitle: "5"
-description: >
-  Read Lamentations 5 Online | Remember, O LORD, what is come upon us: consider, and behold our reproach...
+description: "Lamentations 5 (KJV): Remember, O LORD, what is come upon us: consider, and behold our reproach..."
 weight: 5
 ---
 
