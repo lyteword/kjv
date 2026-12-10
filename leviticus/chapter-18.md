@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 18 KJV | Read the Bible Online"
+title: "Leviticus 18"
 linkTitle: "18"
-description: >
-  Read Leviticus 18 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 18 (KJV): And the LORD spake unto Moses, saying..."
 weight: 18
 ---
 

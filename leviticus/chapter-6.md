@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 6 KJV | Read the Bible Online"
+title: "Leviticus 6"
 linkTitle: "6"
-description: >
-  Read Leviticus 6 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 6 (KJV): And the LORD spake unto Moses, saying..."
 weight: 6
 ---
 

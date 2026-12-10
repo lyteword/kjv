@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 27 KJV | Read the Bible Online"
+title: "Leviticus 27"
 linkTitle: "27"
-description: >
-  Read Leviticus 27 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 27 (KJV): And the LORD spake unto Moses, saying..."
 weight: 27
 ---
 

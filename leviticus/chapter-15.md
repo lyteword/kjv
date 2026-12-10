@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 15 KJV | Read the Bible Online"
+title: "Leviticus 15"
 linkTitle: "15"
-description: >
-  Read Leviticus 15 Online | And the LORD spake unto Moses and to Aaron, saying...
+description: "Leviticus 15 (KJV): And the LORD spake unto Moses and to Aaron, saying..."
 weight: 15
 ---
 

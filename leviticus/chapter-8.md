@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 8 KJV | Read the Bible Online"
+title: "Leviticus 8"
 linkTitle: "8"
-description: >
-  Read Leviticus 8 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 8 (KJV): And the LORD spake unto Moses, saying..."
 weight: 8
 ---
 
