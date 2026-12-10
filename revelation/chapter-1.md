@@ -1,8 +1,7 @@
 ---
-title: "Revelation 1 KJV | Read the Bible Online"
+title: "Revelation 1"
 linkTitle: "1"
-description: >
-  Read Revelation 1 Online | The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified *it* by his angel unto his servant John...
+description: "Revelation 1 (KJV): The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John..."
 weight: 1
 ---
 

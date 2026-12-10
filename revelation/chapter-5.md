@@ -1,8 +1,7 @@
 ---
-title: "Revelation 5 KJV | Read the Bible Online"
+title: "Revelation 5"
 linkTitle: "5"
-description: >
-  Read Revelation 5 Online | And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals...
+description: "Revelation 5 (KJV): And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals..."
 weight: 5
 ---
 
