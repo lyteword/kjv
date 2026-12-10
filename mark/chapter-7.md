@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 KJV | Read the Bible Online"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Read Mark 7 Online | Then came together unto him the Pharisees, and certain of the scribes, which came from Jerusalem...
+description: "Mark 7 (KJV): Then came together unto him the Pharisees, and certain of the scribes, which came from Jerusalem..."
 weight: 7
 ---
 
