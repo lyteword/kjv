@@ -1,8 +1,7 @@
 ---
-title: "Galatians 3 KJV | Read the Bible Online"
+title: "Galatians 3"
 linkTitle: "3"
-description: >
-  Read Galatians 3 Online | O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you...
+description: "Galatians 3 (KJV): O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you..."
 weight: 3
 ---
 

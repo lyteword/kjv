@@ -1,8 +1,7 @@
 ---
-title: "Galatians 5 KJV | Read the Bible Online"
+title: "Galatians 5"
 linkTitle: "5"
-description: >
-  Read Galatians 5 Online | Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage...
+description: "Galatians 5 (KJV): Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage..."
 weight: 5
 ---
 
