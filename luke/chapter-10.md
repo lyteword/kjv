@@ -1,8 +1,7 @@
 ---
-title: "Luke 10 KJV | Read the Bible Online"
+title: "Luke 10"
 linkTitle: "10"
-description: >
-  Read Luke 10 Online | After these things the Lord appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come...
+description: "Luke 10 (KJV): After these things the Lord appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come..."
 weight: 10
 ---
 

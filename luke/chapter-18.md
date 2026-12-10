@@ -1,8 +1,7 @@
 ---
-title: "Luke 18 KJV | Read the Bible Online"
+title: "Luke 18"
 linkTitle: "18"
-description: >
-  Read Luke 18 Online | And he spake a parable unto them *to this end*, that men ought always to pray, and not to faint...
+description: "Luke 18 (KJV): And he spake a parable unto them to this end, that men ought always to pray, and not to faint..."
 weight: 18
 ---
 
