@@ -1,8 +1,7 @@
 ---
-title: "Joel 1 KJV | Read the Bible Online"
+title: "Joel 1"
 linkTitle: "1"
-description: >
-  Read Joel 1 Online | The word of the LORD that came to Joel the son of Pethuel...
+description: "Joel 1 (KJV): The word of the LORD that came to Joel the son of Pethuel..."
 weight: 1
 ---
 
