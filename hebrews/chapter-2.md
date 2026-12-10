@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 2 KJV | Read the Bible Online"
+title: "Hebrews 2"
 linkTitle: "2"
-description: >
-  Read Hebrews 2 Online | Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let *them* slip...
+description: "Hebrews 2 (KJV): Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip..."
 weight: 2
 ---
 

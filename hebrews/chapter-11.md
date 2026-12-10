@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 11 KJV | Read the Bible Online"
+title: "Hebrews 11"
 linkTitle: "11"
-description: >
-  Read Hebrews 11 Online | Now faith is the substance of things hoped for, the evidence of things not seen...
+description: "Hebrews 11 (KJV): Now faith is the substance of things hoped for, the evidence of things not seen..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 6 KJV | Read the Bible Online"
+title: "Hebrews 6"
 linkTitle: "6"
-description: >
-  Read Hebrews 6 Online | Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God...
+description: "Hebrews 6 (KJV): Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God..."
 weight: 6
 ---
 
