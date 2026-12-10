@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 7 KJV | Read the Bible Online"
+title: "Zechariah 7"
 linkTitle: "7"
-description: >
-  Read Zechariah 7 Online | And it came to pass in the fourth year of king Darius, *that* the word of the LORD came unto Zechariah in the fourth *day* of the ninth month, *even* in Chisleu...
+description: "Zechariah 7 (KJV): And it came to pass in the fourth year of king Darius, that the word of the LORD came unto Zechariah in the fourth day of the ninth month, even in Chisleu..."
 weight: 7
 ---
 

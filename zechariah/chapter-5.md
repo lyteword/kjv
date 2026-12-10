@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 5 KJV | Read the Bible Online"
+title: "Zechariah 5"
 linkTitle: "5"
-description: >
-  Read Zechariah 5 Online | Then I turned, and lifted up mine eyes, and looked, and behold a flying roll...
+description: "Zechariah 5 (KJV): Then I turned, and lifted up mine eyes, and looked, and behold a flying roll..."
 weight: 5
 ---
 
