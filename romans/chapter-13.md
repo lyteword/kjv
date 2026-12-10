@@ -1,8 +1,7 @@
 ---
-title: "Romans 13 KJV | Read the Bible Online"
+title: "Romans 13"
 linkTitle: "13"
-description: >
-  Read Romans 13 Online | Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God...
+description: "Romans 13 (KJV): Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God..."
 weight: 13
 ---
 

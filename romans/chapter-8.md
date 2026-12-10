@@ -1,8 +1,7 @@
 ---
-title: "Romans 8 KJV | Read the Bible Online"
+title: "Romans 8"
 linkTitle: "8"
-description: >
-  Read Romans 8 Online | *There is* therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit...
+description: "Romans 8 (KJV): There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit..."
 weight: 8
 ---
 
