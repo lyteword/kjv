@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 5 KJV | Read the Bible Online"
+title: "1 Thessalonians 5"
 linkTitle: "5"
-description: >
-  Read 1 Thessalonians 5 Online | But of the times and the seasons, brethren, ye have no need that I write unto you...
+description: "1 Thessalonians 5 (KJV): But of the times and the seasons, brethren, ye have no need that I write unto you..."
 weight: 5
 ---
 
