@@ -1,8 +1,7 @@
 ---
-title: "Daniel 6 KJV | Read the Bible Online"
+title: "Daniel 6"
 linkTitle: "6"
-description: >
-  Read Daniel 6 Online | It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom...
+description: "Daniel 6 (KJV): It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom..."
 weight: 6
 ---
 
