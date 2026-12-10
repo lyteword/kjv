@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 6 KJV | Read the Bible Online"
+title: "Ecclesiastes 6"
 linkTitle: "6"
-description: >
-  Read Ecclesiastes 6 Online | There is an evil which I have seen under the sun, and it *is* common among men...
+description: "Ecclesiastes 6 (KJV): There is an evil which I have seen under the sun, and it is common among men..."
 weight: 6
 ---
 

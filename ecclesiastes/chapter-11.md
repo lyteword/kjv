@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 11 KJV | Read the Bible Online"
+title: "Ecclesiastes 11"
 linkTitle: "11"
-description: >
-  Read Ecclesiastes 11 Online | Cast thy bread upon the waters: for thou shalt find it after many days...
+description: "Ecclesiastes 11 (KJV): Cast thy bread upon the waters: for thou shalt find it after many days..."
 weight: 11
 ---
 
