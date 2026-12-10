@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 5 KJV | Read the Bible Online"
+title: "1 Timothy 5"
 linkTitle: "5"
-description: >
-  Read 1 Timothy 5 Online | Rebuke not an elder, but intreat *him* as a father; *and* the younger men as brethren...
+description: "1 Timothy 5 (KJV): Rebuke not an elder, but intreat him as a father; and the younger men as brethren..."
 weight: 5
 ---
 

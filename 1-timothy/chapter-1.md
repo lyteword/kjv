@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 1 KJV | Read the Bible Online"
+title: "1 Timothy 1"
 linkTitle: "1"
-description: >
-  Read 1 Timothy 1 Online | Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, *which is* our hope...
+description: "1 Timothy 1 (KJV): Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope..."
 weight: 1
 ---
 
