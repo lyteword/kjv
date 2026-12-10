@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 6 KJV | Read the Bible Online"
+title: "2 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 2 Samuel 6 Online | Again, David gathered together all *the* chosen *men* of Israel, thirty thousand...
+description: "2 Samuel 6 (KJV): Again, David gathered together all the chosen men of Israel, thirty thousand..."
 weight: 6
 ---
 

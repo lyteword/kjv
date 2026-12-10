@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 8 KJV | Read the Bible Online"
+title: "2 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 2 Samuel 8 Online | And after this it came to pass, that David smote the Philistines, and subdued them: and David took Metheg-ammah out of the hand of the Philistines...
+description: "2 Samuel 8 (KJV): And after this it came to pass, that David smote the Philistines, and subdued them: and David took Metheg-ammah out of the hand of the Philistines..."
 weight: 8
 ---
 
