@@ -1,8 +1,7 @@
 ---
-title: "Acts 12 KJV | Read the Bible Online"
+title: "Acts 12"
 linkTitle: "12"
-description: >
-  Read Acts 12 Online | Now about that time Herod the king stretched forth *his* hands to vex certain of the church...
+description: "Acts 12 (KJV): Now about that time Herod the king stretched forth his hands to vex certain of the church..."
 weight: 12
 ---
 

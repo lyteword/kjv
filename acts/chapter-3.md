@@ -1,8 +1,7 @@
 ---
-title: "Acts 3 KJV | Read the Bible Online"
+title: "Acts 3"
 linkTitle: "3"
-description: >
-  Read Acts 3 Online | Now Peter and John went up together into the temple at the hour of prayer, *being* the ninth *hour*...
+description: "Acts 3 (KJV): Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour..."
 weight: 3
 ---
 

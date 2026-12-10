@@ -1,8 +1,7 @@
 ---
-title: "Acts 1 KJV | Read the Bible Online"
+title: "Acts 1"
 linkTitle: "1"
-description: >
-  Read Acts 1 Online | The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach...
+description: "Acts 1 (KJV): The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach..."
 weight: 1
 ---
 

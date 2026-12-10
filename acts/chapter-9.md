@@ -1,8 +1,7 @@
 ---
-title: "Acts 9 KJV | Read the Bible Online"
+title: "Acts 9"
 linkTitle: "9"
-description: >
-  Read Acts 9 Online | And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest...
+description: "Acts 9 (KJV): And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest..."
 weight: 9
 ---
 
