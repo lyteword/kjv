@@ -1,8 +1,7 @@
 ---
-title: "Matthew 12 KJV | Read the Bible Online"
+title: "Matthew 12"
 linkTitle: "12"
-description: >
-  Read Matthew 12 Online | At that time Jesus went on the sabbath day through the corn; and his disciples were an hungred, and began to pluck the ears of corn, and to eat...
+description: "Matthew 12 (KJV): At that time Jesus went on the sabbath day through the corn; and his disciples were an hungred, and began to pluck the ears of corn, and to eat..."
 weight: 12
 ---
 

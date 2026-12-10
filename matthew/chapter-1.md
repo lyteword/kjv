@@ -1,8 +1,7 @@
 ---
-title: "Matthew 1 KJV | Read the Bible Online"
+title: "Matthew 1"
 linkTitle: "1"
-description: >
-  Read Matthew 1 Online | The book of the generation of Jesus Christ, the son of David, the son of Abraham...
+description: "Matthew 1 (KJV): The book of the generation of Jesus Christ, the son of David, the son of Abraham..."
 weight: 1
 ---
 

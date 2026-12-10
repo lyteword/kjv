@@ -1,8 +1,7 @@
 ---
-title: "Matthew 3 KJV | Read the Bible Online"
+title: "Matthew 3"
 linkTitle: "3"
-description: >
-  Read Matthew 3 Online | In those days came John the Baptist, preaching in the wilderness of Judaea...
+description: "Matthew 3 (KJV): In those days came John the Baptist, preaching in the wilderness of Judaea..."
 weight: 3
 ---
 

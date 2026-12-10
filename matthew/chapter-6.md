@@ -1,8 +1,7 @@
 ---
-title: "Matthew 6 KJV | Read the Bible Online"
+title: "Matthew 6"
 linkTitle: "6"
-description: >
-  Read Matthew 6 Online | Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven...
+description: "Matthew 6 (KJV): Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 17 KJV | Read the Bible Online"
+title: "Matthew 17"
 linkTitle: "17"
-description: >
-  Read Matthew 17 Online | And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart...
+description: "Matthew 17 (KJV): And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart..."
 weight: 17
 ---
 

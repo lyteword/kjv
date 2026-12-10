@@ -1,8 +1,7 @@
 ---
-title: "Matthew 19 KJV | Read the Bible Online"
+title: "Matthew 19"
 linkTitle: "19"
-description: >
-  Read Matthew 19 Online | And it came to pass, *that* when Jesus had finished these sayings, he departed from Galilee, and came into the coasts of Judaea beyond Jordan...
+description: "Matthew 19 (KJV): And it came to pass, that when Jesus had finished these sayings, he departed from Galilee, and came into the coasts of Judaea beyond Jordan..."
 weight: 19
 ---
 

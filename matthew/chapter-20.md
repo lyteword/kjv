@@ -1,8 +1,7 @@
 ---
-title: "Matthew 20 KJV | Read the Bible Online"
+title: "Matthew 20"
 linkTitle: "20"
-description: >
-  Read Matthew 20 Online | For the kingdom of heaven is like unto a man *that is* an householder, which went out early in the morning to hire labourers into his vineyard...
+description: "Matthew 20 (KJV): For the kingdom of heaven is like unto a man that is an householder, which went out early in the morning to hire labourers into his vineyard..."
 weight: 20
 ---
 

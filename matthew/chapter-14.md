@@ -1,8 +1,7 @@
 ---
-title: "Matthew 14 KJV | Read the Bible Online"
+title: "Matthew 14"
 linkTitle: "14"
-description: >
-  Read Matthew 14 Online | At that time Herod the tetrarch heard of the fame of Jesus...
+description: "Matthew 14 (KJV): At that time Herod the tetrarch heard of the fame of Jesus..."
 weight: 14
 ---
 
