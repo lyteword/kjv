@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 3 KJV | Read the Bible Online"
+title: "2 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 2 Timothy 3 Online | This know also, that in the last days perilous times shall come...
+description: "2 Timothy 3 (KJV): This know also, that in the last days perilous times shall come..."
 weight: 3
 ---
 
