@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 21 KJV | Read the Bible Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 1 Chronicles 21 Online | And Satan stood up against Israel, and provoked David to number Israel...
+description: "1 Chronicles 21 (KJV): And Satan stood up against Israel, and provoked David to number Israel..."
 weight: 21
 ---
 

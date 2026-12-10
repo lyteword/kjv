@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 4 KJV | Read the Bible Online"
+title: "1 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 1 Chronicles 4 Online | The sons of Judah; Pharez, Hezron, and Carmi, and Hur, and Shobal...
+description: "1 Chronicles 4 (KJV): The sons of Judah; Pharez, Hezron, and Carmi, and Hur, and Shobal..."
 weight: 4
 ---
 

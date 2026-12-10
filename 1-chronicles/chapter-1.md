@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 1 KJV | Read the Bible Online"
+title: "1 Chronicles 1"
 linkTitle: "1"
-description: >
-  Read 1 Chronicles 1 Online | Adam, Sheth, Enosh...
+description: "1 Chronicles 1 (KJV): Adam, Sheth, Enosh..."
 weight: 1
 ---
 

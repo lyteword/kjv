@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 6 KJV | Read the Bible Online"
+title: "1 Chronicles 6"
 linkTitle: "6"
-description: >
-  Read 1 Chronicles 6 Online | The sons of Levi; Gershon, Kohath, and Merari...
+description: "1 Chronicles 6 (KJV): The sons of Levi; Gershon, Kohath, and Merari..."
 weight: 6
 ---
 
