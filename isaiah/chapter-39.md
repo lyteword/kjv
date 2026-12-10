@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 39 KJV | Read the Bible Online"
+title: "Isaiah 39"
 linkTitle: "39"
-description: >
-  Read Isaiah 39 Online | At that time Merodach-baladan, the son of Baladan, king of Babylon, sent letters and a present to Hezekiah: for he had heard that he had been sick, and was recovered...
+description: "Isaiah 39 (KJV): At that time Merodach-baladan, the son of Baladan, king of Babylon, sent letters and a present to Hezekiah: for he had heard that he had been sick, and was recovered..."
 weight: 39
 ---
 

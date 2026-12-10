@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 66 KJV | Read the Bible Online"
+title: "Isaiah 66"
 linkTitle: "66"
-description: >
-  Read Isaiah 66 Online | Thus saith the LORD, The heaven *is* my throne, and the earth *is* my footstool: where *is* the house that ye build unto me? and where *is* the place of my rest...
+description: "Isaiah 66 (KJV): Thus saith the LORD, The heaven is my throne, and the earth is my footstool: where is the house that ye build unto me? and where is the place of my rest..."
 weight: 66
 ---
 

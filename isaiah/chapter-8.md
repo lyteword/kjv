@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 8 KJV | Read the Bible Online"
+title: "Isaiah 8"
 linkTitle: "8"
-description: >
-  Read Isaiah 8 Online | Moreover the LORD said unto me, Take thee a great roll, and write in it with a man’s pen concerning Maher-shalal-hash-baz...
+description: "Isaiah 8 (KJV): Moreover the LORD said unto me, Take thee a great roll, and write in it with a man’s pen concerning Maher-shalal-hash-baz..."
 weight: 8
 ---
 

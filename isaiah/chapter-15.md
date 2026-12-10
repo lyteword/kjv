@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 15 KJV | Read the Bible Online"
+title: "Isaiah 15"
 linkTitle: "15"
-description: >
-  Read Isaiah 15 Online | The burden of Moab. Because in the night Ar of Moab is laid waste, *and* brought to silence; because in the night Kir of Moab is laid waste, *and* brought to silence...
+description: "Isaiah 15 (KJV): The burden of Moab. Because in the night Ar of Moab is laid waste, and brought to silence; because in the night Kir of Moab is laid waste, and brought to silence..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 5 KJV | Read the Bible Online"
+title: "Isaiah 5"
 linkTitle: "5"
-description: >
-  Read Isaiah 5 Online | Now will I sing to my wellbeloved a song of my beloved touching his vineyard. My wellbeloved hath a vineyard in a very fruitful hill...
+description: "Isaiah 5 (KJV): Now will I sing to my wellbeloved a song of my beloved touching his vineyard. My wellbeloved hath a vineyard in a very fruitful hill..."
 weight: 5
 ---
 

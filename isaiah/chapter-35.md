@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 35 KJV | Read the Bible Online"
+title: "Isaiah 35"
 linkTitle: "35"
-description: >
-  Read Isaiah 35 Online | The wilderness and the solitary place shall be glad for them; and the desert shall rejoice, and blossom as the rose...
+description: "Isaiah 35 (KJV): The wilderness and the solitary place shall be glad for them; and the desert shall rejoice, and blossom as the rose..."
 weight: 35
 ---
 
