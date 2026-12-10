@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 19 KJV | Read the Bible Online"
+title: "2 Kings 19"
 linkTitle: "19"
-description: >
-  Read 2 Kings 19 Online | And it came to pass, when king Hezekiah heard *it*, that he rent his clothes, and covered himself with sackcloth, and went into the house of the LORD...
+description: "2 Kings 19 (KJV): And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of the LORD..."
 weight: 19
 ---
 

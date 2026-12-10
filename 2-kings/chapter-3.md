@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 3 KJV | Read the Bible Online"
+title: "2 Kings 3"
 linkTitle: "3"
-description: >
-  Read 2 Kings 3 Online | Now Jehoram the son of Ahab began to reign over Israel in Samaria the eighteenth year of Jehoshaphat king of Judah, and reigned twelve years...
+description: "2 Kings 3 (KJV): Now Jehoram the son of Ahab began to reign over Israel in Samaria the eighteenth year of Jehoshaphat king of Judah, and reigned twelve years..."
 weight: 3
 ---
 
