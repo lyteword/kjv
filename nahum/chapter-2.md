@@ -1,8 +1,7 @@
 ---
-title: "Nahum 2 KJV | Read the Bible Online"
+title: "Nahum 2"
 linkTitle: "2"
-description: >
-  Read Nahum 2 Online | He that dasheth in pieces is come up before thy face: keep the munition, watch the way, make *thy* loins strong, fortify *thy* power mightily...
+description: "Nahum 2 (KJV): He that dasheth in pieces is come up before thy face: keep the munition, watch the way, make thy loins strong, fortify thy power mightily..."
 weight: 2
 ---
 
