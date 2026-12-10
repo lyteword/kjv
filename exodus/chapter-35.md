@@ -1,8 +1,7 @@
 ---
-title: "Exodus 35 KJV | Read the Bible Online"
+title: "Exodus 35"
 linkTitle: "35"
-description: >
-  Read Exodus 35 Online | And Moses gathered all the congregation of the children of Israel together, and said unto them, These *are* the words which the LORD hath commanded, that *ye* should do them...
+description: "Exodus 35 (KJV): And Moses gathered all the congregation of the children of Israel together, and said unto them, These are the words which the LORD hath commanded, that ye should do them..."
 weight: 35
 ---
 

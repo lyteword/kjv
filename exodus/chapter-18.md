@@ -1,8 +1,7 @@
 ---
-title: "Exodus 18 KJV | Read the Bible Online"
+title: "Exodus 18"
 linkTitle: "18"
-description: >
-  Read Exodus 18 Online | When Jethro, the priest of Midian, Moses’ father in law, heard of all that God had done for Moses, and for Israel his people, *and* that the LORD had brought Israel out of Egypt...
+description: "Exodus 18 (KJV): When Jethro, the priest of Midian, Moses’ father in law, heard of all that God had done for Moses, and for Israel his people, and that the LORD had brought Israel out of Egypt..."
 weight: 18
 ---
 

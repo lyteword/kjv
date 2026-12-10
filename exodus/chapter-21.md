@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 KJV | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | Now these *are* the judgments which thou shalt set before them...
+description: "Exodus 21 (KJV): Now these are the judgments which thou shalt set before them..."
 weight: 21
 ---
 
