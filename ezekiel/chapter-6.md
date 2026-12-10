@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 6 KJV | Read the Bible Online"
+title: "Ezekiel 6"
 linkTitle: "6"
-description: >
-  Read Ezekiel 6 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 6 (KJV): And the word of the LORD came unto me, saying..."
 weight: 6
 ---
 

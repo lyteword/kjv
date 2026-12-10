@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 30 KJV | Read the Bible Online"
+title: "Ezekiel 30"
 linkTitle: "30"
-description: >
-  Read Ezekiel 30 Online | The word of the LORD came again unto me, saying...
+description: "Ezekiel 30 (KJV): The word of the LORD came again unto me, saying..."
 weight: 30
 ---
 

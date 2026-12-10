@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 35 KJV | Read the Bible Online"
+title: "Ezekiel 35"
 linkTitle: "35"
-description: >
-  Read Ezekiel 35 Online | Moreover the word of the LORD came unto me, saying...
+description: "Ezekiel 35 (KJV): Moreover the word of the LORD came unto me, saying..."
 weight: 35
 ---
 

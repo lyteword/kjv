@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 36 KJV | Read the Bible Online"
+title: "Ezekiel 36"
 linkTitle: "36"
-description: >
-  Read Ezekiel 36 Online | Also, thou son of man, prophesy unto the mountains of Israel, and say, Ye mountains of Israel, hear the word of the LORD...
+description: "Ezekiel 36 (KJV): Also, thou son of man, prophesy unto the mountains of Israel, and say, Ye mountains of Israel, hear the word of the LORD..."
 weight: 36
 ---
 

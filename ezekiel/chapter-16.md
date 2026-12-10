@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 16 KJV | Read the Bible Online"
+title: "Ezekiel 16"
 linkTitle: "16"
-description: >
-  Read Ezekiel 16 Online | Again the word of the LORD came unto me, saying...
+description: "Ezekiel 16 (KJV): Again the word of the LORD came unto me, saying..."
 weight: 16
 ---
 

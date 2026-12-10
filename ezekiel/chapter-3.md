@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 3 KJV | Read the Bible Online"
+title: "Ezekiel 3"
 linkTitle: "3"
-description: >
-  Read Ezekiel 3 Online | Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel...
+description: "Ezekiel 3 (KJV): Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel..."
 weight: 3
 ---
 

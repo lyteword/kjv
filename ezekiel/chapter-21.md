@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 21 KJV | Read the Bible Online"
+title: "Ezekiel 21"
 linkTitle: "21"
-description: >
-  Read Ezekiel 21 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 21 (KJV): And the word of the LORD came unto me, saying..."
 weight: 21
 ---
 
