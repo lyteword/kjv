@@ -1,8 +1,7 @@
 ---
-title: "Numbers 21 KJV | Read the Bible Online"
+title: "Numbers 21"
 linkTitle: "21"
-description: >
-  Read Numbers 21 Online | And *when* king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took *some* of them prisoners...
+description: "Numbers 21 (KJV): And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners..."
 weight: 21
 ---
 

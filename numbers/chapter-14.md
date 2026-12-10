@@ -1,8 +1,7 @@
 ---
-title: "Numbers 14 KJV | Read the Bible Online"
+title: "Numbers 14"
 linkTitle: "14"
-description: >
-  Read Numbers 14 Online | And all the congregation lifted up their voice, and cried; and the people wept that night...
+description: "Numbers 14 (KJV): And all the congregation lifted up their voice, and cried; and the people wept that night..."
 weight: 14
 ---
 

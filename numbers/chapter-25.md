@@ -1,8 +1,7 @@
 ---
-title: "Numbers 25 KJV | Read the Bible Online"
+title: "Numbers 25"
 linkTitle: "25"
-description: >
-  Read Numbers 25 Online | And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab...
+description: "Numbers 25 (KJV): And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab..."
 weight: 25
 ---
 

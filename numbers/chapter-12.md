@@ -1,8 +1,7 @@
 ---
-title: "Numbers 12 KJV | Read the Bible Online"
+title: "Numbers 12"
 linkTitle: "12"
-description: >
-  Read Numbers 12 Online | And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman...
+description: "Numbers 12 (KJV): And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman..."
 weight: 12
 ---
 

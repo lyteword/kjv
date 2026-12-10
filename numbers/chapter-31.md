@@ -1,8 +1,7 @@
 ---
-title: "Numbers 31 KJV | Read the Bible Online"
+title: "Numbers 31"
 linkTitle: "31"
-description: >
-  Read Numbers 31 Online | And the LORD spake unto Moses, saying...
+description: "Numbers 31 (KJV): And the LORD spake unto Moses, saying..."
 weight: 31
 ---
 

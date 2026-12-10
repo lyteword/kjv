@@ -1,8 +1,7 @@
 ---
-title: "Numbers 8 KJV | Read the Bible Online"
+title: "Numbers 8"
 linkTitle: "8"
-description: >
-  Read Numbers 8 Online | And the LORD spake unto Moses, saying...
+description: "Numbers 8 (KJV): And the LORD spake unto Moses, saying..."
 weight: 8
 ---
 
