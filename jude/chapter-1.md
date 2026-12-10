@@ -1,8 +1,7 @@
 ---
-title: "Jude 1 KJV | Read the Bible Online"
+title: "Jude 1"
 linkTitle: "1"
-description: >
-  Read Jude 1 Online | Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, *and* called...
+description: "Jude 1 (KJV): Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called..."
 weight: 1
 ---
 
