@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 7 KJV | Read the Bible Online"
+title: "Song of Solomon 7"
 linkTitle: "7"
-description: >
-  Read Song Of Solomon 7 Online | How beautiful are thy feet with shoes, O prince’s daughter! the joints of thy thighs *are* like jewels, the work of the hands of a cunning workman...
+description: "Song of Solomon 7 (KJV): How beautiful are thy feet with shoes, O prince’s daughter! the joints of thy thighs are like jewels, the work of the hands of a cunning workman..."
 weight: 7
 ---
 

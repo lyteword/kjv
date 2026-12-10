@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 4 KJV | Read the Bible Online"
+title: "Song of Solomon 4"
 linkTitle: "4"
-description: >
-  Read Song Of Solomon 4 Online | Behold, thou *art* fair, my love; behold, thou *art* fair; thou *hast* doves’ eyes within thy locks: thy hair *is* as a flock of goats, that appear from mount Gilead...
+description: "Song of Solomon 4 (KJV): Behold, thou art fair, my love; behold, thou art fair; thou hast doves’ eyes within thy locks: thy hair is as a flock of goats, that appear from mount Gilead..."
 weight: 4
 ---
 
