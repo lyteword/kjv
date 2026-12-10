@@ -1,8 +1,7 @@
 ---
-title: "Esther 8 KJV | Read the Bible Online"
+title: "Esther 8"
 linkTitle: "8"
-description: >
-  Read Esther 8 Online | On that day did the king Ahasuerus give the house of Haman the Jews’ enemy unto Esther the queen. And Mordecai came before the king; for Esther had told what he *was* unto her...
+description: "Esther 8 (KJV): On that day did the king Ahasuerus give the house of Haman the Jews’ enemy unto Esther the queen. And Mordecai came before the king; for Esther had told what he was unto her..."
 weight: 8
 ---
 

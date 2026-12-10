@@ -1,8 +1,7 @@
 ---
-title: "Esther 7 KJV | Read the Bible Online"
+title: "Esther 7"
 linkTitle: "7"
-description: >
-  Read Esther 7 Online | So the king and Haman came to banquet with Esther the queen...
+description: "Esther 7 (KJV): So the king and Haman came to banquet with Esther the queen..."
 weight: 7
 ---
 
