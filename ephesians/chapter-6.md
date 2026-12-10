@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 6 KJV | Read the Bible Online"
+title: "Ephesians 6"
 linkTitle: "6"
-description: >
-  Read Ephesians 6 Online | Children, obey your parents in the Lord: for this is right...
+description: "Ephesians 6 (KJV): Children, obey your parents in the Lord: for this is right..."
 weight: 6
 ---
 

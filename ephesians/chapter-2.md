@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 2 KJV | Read the Bible Online"
+title: "Ephesians 2"
 linkTitle: "2"
-description: >
-  Read Ephesians 2 Online | And you *hath he quickened*, who were dead in trespasses and sins...
+description: "Ephesians 2 (KJV): And you hath he quickened, who were dead in trespasses and sins..."
 weight: 2
 ---
 
