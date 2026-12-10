@@ -1,8 +1,7 @@
 ---
-title: "Jonah 1 KJV | Read the Bible Online"
+title: "Jonah 1"
 linkTitle: "1"
-description: >
-  Read Jonah 1 Online | Now the word of the LORD came unto Jonah the son of Amittai, saying...
+description: "Jonah 1 (KJV): Now the word of the LORD came unto Jonah the son of Amittai, saying..."
 weight: 1
 ---
 
