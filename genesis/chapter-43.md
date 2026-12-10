@@ -1,8 +1,7 @@
 ---
-title: "Genesis 43 KJV | Read the Bible Online"
+title: "Genesis 43"
 linkTitle: "43"
-description: >
-  Read Genesis 43 Online | And the famine *was* sore in the land...
+description: "Genesis 43 (KJV): And the famine was sore in the land..."
 weight: 43
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 36 KJV | Read the Bible Online"
+title: "Genesis 36"
 linkTitle: "36"
-description: >
-  Read Genesis 36 Online | Now these *are* the generations of Esau, who *is* Edom...
+description: "Genesis 36 (KJV): Now these are the generations of Esau, who is Edom..."
 weight: 36
 ---
 

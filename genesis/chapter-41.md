@@ -1,8 +1,7 @@
 ---
-title: "Genesis 41 KJV | Read the Bible Online"
+title: "Genesis 41"
 linkTitle: "41"
-description: >
-  Read Genesis 41 Online | And it came to pass at the end of two full years, that Pharaoh dreamed: and, behold, he stood by the river...
+description: "Genesis 41 (KJV): And it came to pass at the end of two full years, that Pharaoh dreamed: and, behold, he stood by the river..."
 weight: 41
 ---
 

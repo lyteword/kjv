@@ -1,8 +1,7 @@
 ---
-title: "Genesis 9 KJV | Read the Bible Online"
+title: "Genesis 9"
 linkTitle: "9"
-description: >
-  Read Genesis 9 Online | And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth...
+description: "Genesis 9 (KJV): And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth..."
 weight: 9
 ---
 

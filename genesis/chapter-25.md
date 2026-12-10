@@ -1,8 +1,7 @@
 ---
-title: "Genesis 25 KJV | Read the Bible Online"
+title: "Genesis 25"
 linkTitle: "25"
-description: >
-  Read Genesis 25 Online | Then again Abraham took a wife, and her name *was* Keturah...
+description: "Genesis 25 (KJV): Then again Abraham took a wife, and her name was Keturah..."
 weight: 25
 ---
 

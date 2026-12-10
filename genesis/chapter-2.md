@@ -1,8 +1,7 @@
 ---
-title: "Genesis 2 KJV | Read the Bible Online"
+title: "Genesis 2"
 linkTitle: "2"
-description: >
-  Read Genesis 2 Online | Thus the heavens and the earth were finished, and all the host of them...
+description: "Genesis 2 (KJV): Thus the heavens and the earth were finished, and all the host of them..."
 weight: 2
 ---
 

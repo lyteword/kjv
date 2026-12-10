@@ -1,8 +1,7 @@
 ---
-title: "Genesis 37 KJV | Read the Bible Online"
+title: "Genesis 37"
 linkTitle: "37"
-description: >
-  Read Genesis 37 Online | And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan...
+description: "Genesis 37 (KJV): And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan..."
 weight: 37
 ---
 

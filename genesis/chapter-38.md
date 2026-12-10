@@ -1,8 +1,7 @@
 ---
-title: "Genesis 38 KJV | Read the Bible Online"
+title: "Genesis 38"
 linkTitle: "38"
-description: >
-  Read Genesis 38 Online | And it came to pass at that time, that Judah went down from his brethren, and turned in to a certain Adullamite, whose name *was* Hirah...
+description: "Genesis 38 (KJV): And it came to pass at that time, that Judah went down from his brethren, and turned in to a certain Adullamite, whose name was Hirah..."
 weight: 38
 ---
 

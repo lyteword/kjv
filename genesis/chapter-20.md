@@ -1,8 +1,7 @@
 ---
-title: "Genesis 20 KJV | Read the Bible Online"
+title: "Genesis 20"
 linkTitle: "20"
-description: >
-  Read Genesis 20 Online | And Abraham journeyed from thence toward the south country, and dwelled between Kadesh and Shur, and sojourned in Gerar...
+description: "Genesis 20 (KJV): And Abraham journeyed from thence toward the south country, and dwelled between Kadesh and Shur, and sojourned in Gerar..."
 weight: 20
 ---
 
