@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 16 KJV | Read the Bible Online"
+title: "1 Kings 16"
 linkTitle: "16"
-description: >
-  Read 1 Kings 16 Online | Then the word of the LORD came to Jehu the son of Hanani against Baasha, saying...
+description: "1 Kings 16 (KJV): Then the word of the LORD came to Jehu the son of Hanani against Baasha, saying..."
 weight: 16
 ---
 

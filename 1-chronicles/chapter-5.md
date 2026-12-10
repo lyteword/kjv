@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 5 KJV | Read the Bible Online"
+title: "1 Chronicles 5"
 linkTitle: "5"
-description: >
-  Read 1 Chronicles 5 Online | Now the sons of Reuben the firstborn of Israel, (for he *was* the firstborn; but, forasmuch as he defiled his father’s bed, his birthright was given unto the sons of Joseph the son of Israel: and the genealogy is not to be reckoned after the birthright...
+description: "1 Chronicles 5 (KJV): Now the sons of Reuben the firstborn of Israel, (for he was the firstborn; but, forasmuch as he defiled his father’s bed, his birthright was given unto the sons of Joseph the son of Israel: and the genealogy is not to be reckoned after the birthright..."
 weight: 5
 ---
 

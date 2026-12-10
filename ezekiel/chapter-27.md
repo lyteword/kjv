@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 27 KJV | Read the Bible Online"
+title: "Ezekiel 27"
 linkTitle: "27"
-description: >
-  Read Ezekiel 27 Online | The word of the LORD came again unto me, saying...
+description: "Ezekiel 27 (KJV): The word of the LORD came again unto me, saying..."
 weight: 27
 ---
 

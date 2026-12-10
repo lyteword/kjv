@@ -1,8 +1,7 @@
 ---
-title: "Acts 26 KJV | Read the Bible Online"
+title: "Acts 26"
 linkTitle: "26"
-description: >
-  Read Acts 26 Online | Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself...
+description: "Acts 26 (KJV): Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself..."
 weight: 26
 ---
 

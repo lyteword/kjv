@@ -1,8 +1,7 @@
 ---
-title: "Romans 1 KJV | Read the Bible Online"
+title: "Romans 1"
 linkTitle: "1"
-description: >
-  Read Romans 1 Online | Paul, a servant of Jesus Christ, called *to be* an apostle, separated unto the gospel of God...
+description: "Romans 1 (KJV): Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God..."
 weight: 1
 ---
 

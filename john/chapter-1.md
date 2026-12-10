@@ -1,8 +1,7 @@
 ---
-title: "John 1 KJV | Read the Bible Online"
+title: "John 1"
 linkTitle: "1"
-description: >
-  Read John 1 Online | In the beginning was the Word, and the Word was with God, and the Word was God...
+description: "John 1 (KJV): In the beginning was the Word, and the Word was with God, and the Word was God..."
 weight: 1
 ---
 

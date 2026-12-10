@@ -1,8 +1,7 @@
 ---
-title: "Matthew 15 KJV | Read the Bible Online"
+title: "Matthew 15"
 linkTitle: "15"
-description: >
-  Read Matthew 15 Online | Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying...
+description: "Matthew 15 (KJV): Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying..."
 weight: 15
 ---
 

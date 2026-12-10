@@ -1,8 +1,7 @@
 ---
-title: "Job 9 KJV | Read the Bible Online"
+title: "Job 9"
 linkTitle: "9"
-description: >
-  Read Job 9 Online | Then Job answered and said...
+description: "Job 9 (KJV): Then Job answered and said..."
 weight: 9
 ---
 

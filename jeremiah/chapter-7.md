@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 7 KJV | Read the Bible Online"
+title: "Jeremiah 7"
 linkTitle: "7"
-description: >
-  Read Jeremiah 7 Online | The word that came to Jeremiah from the LORD, saying...
+description: "Jeremiah 7 (KJV): The word that came to Jeremiah from the LORD, saying..."
 weight: 7
 ---
 

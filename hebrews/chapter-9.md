@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 9 KJV | Read the Bible Online"
+title: "Hebrews 9"
 linkTitle: "9"
-description: >
-  Read Hebrews 9 Online | Then verily the first *covenant* had also ordinances of divine service, and a worldly sanctuary...
+description: "Hebrews 9 (KJV): Then verily the first covenant had also ordinances of divine service, and a worldly sanctuary..."
 weight: 9
 ---
 

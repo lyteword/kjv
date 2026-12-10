@@ -1,8 +1,7 @@
 ---
-title: "Psalm 119 KJV | Read the Bible Online"
+title: "Psalm 119"
 linkTitle: "119"
-description: >
-  Read Psalm 119 Online | Blessed *are* the undefiled in the way, who walk in the law of the LORD...
+description: "Psalm 119 (KJV): Blessed are the undefiled in the way, who walk in the law of the LORD..."
 weight: 119
 ---
 

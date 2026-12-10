@@ -1,8 +1,7 @@
 ---
-title: "Numbers 35 KJV | Read the Bible Online"
+title: "Numbers 35"
 linkTitle: "35"
-description: >
-  Read Numbers 35 Online | And the LORD spake unto Moses in the plains of Moab by Jordan *near* Jericho, saying...
+description: "Numbers 35 (KJV): And the LORD spake unto Moses in the plains of Moab by Jordan near Jericho, saying..."
 weight: 35
 ---
 

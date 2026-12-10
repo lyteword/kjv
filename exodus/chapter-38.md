@@ -1,8 +1,7 @@
 ---
-title: "Exodus 38 KJV | Read the Bible Online"
+title: "Exodus 38"
 linkTitle: "38"
-description: >
-  Read Exodus 38 Online | And he made the altar of burnt offering *of* shittim wood: five cubits *was* the length thereof, and five cubits the breadth thereof; *it was* foursquare; and three cubits the height thereof...
+description: "Exodus 38 (KJV): And he made the altar of burnt offering of shittim wood: five cubits was the length thereof, and five cubits the breadth thereof; it was foursquare; and three cubits the height thereof..."
 weight: 38
 ---
 

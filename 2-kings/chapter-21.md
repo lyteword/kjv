@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 21 KJV | Read the Bible Online"
+title: "2 Kings 21"
 linkTitle: "21"
-description: >
-  Read 2 Kings 21 Online | Manasseh *was* twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name *was* Hephzi-bah...
+description: "2 Kings 21 (KJV): Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother’s name was Hephzi-bah..."
 weight: 21
 ---
 

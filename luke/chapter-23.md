@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 KJV | Read the Bible Online"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Read Luke 23 Online | And the whole multitude of them arose, and led him unto Pilate...
+description: "Luke 23 (KJV): And the whole multitude of them arose, and led him unto Pilate..."
 weight: 23
 ---
 

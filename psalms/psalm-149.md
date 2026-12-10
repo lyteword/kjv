@@ -1,8 +1,7 @@
 ---
-title: "Psalm 149 KJV | Read the Bible Online"
+title: "Psalm 149"
 linkTitle: "149"
-description: >
-  Read Psalm 149 Online | Praise ye the LORD. Sing unto the LORD a new song, *and* his praise in the congregation of saints...
+description: "Psalm 149 (KJV): Praise ye the LORD. Sing unto the LORD a new song, and his praise in the congregation of saints..."
 weight: 149
 ---
 

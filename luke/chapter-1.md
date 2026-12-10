@@ -1,8 +1,7 @@
 ---
-title: "Luke 1 KJV | Read the Bible Online"
+title: "Luke 1"
 linkTitle: "1"
-description: >
-  Read Luke 1 Online | Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us...
+description: "Luke 1 (KJV): Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us..."
 weight: 1
 ---
 

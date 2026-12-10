@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 8 KJV | Read the Bible Online"
+title: "1 Chronicles 8"
 linkTitle: "8"
-description: >
-  Read 1 Chronicles 8 Online | Now Benjamin begat Bela his firstborn, Ashbel the second, and Aharah the third...
+description: "1 Chronicles 8 (KJV): Now Benjamin begat Bela his firstborn, Ashbel the second, and Aharah the third..."
 weight: 8
 ---
 

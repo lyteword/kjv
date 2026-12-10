@@ -1,8 +1,7 @@
 ---
-title: "Psalm 78 KJV | Read the Bible Online"
+title: "Psalm 78"
 linkTitle: "78"
-description: >
-  Read Psalm 78 Online | Give ear, O my people, *to* my law: incline your ears to the words of my mouth...
+description: "Psalm 78 (KJV): Give ear, O my people, to my law: incline your ears to the words of my mouth..."
 weight: 78
 ---
 

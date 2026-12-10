@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 6 KJV | Read the Bible Online"
+title: "2 Kings 6"
 linkTitle: "6"
-description: >
-  Read 2 Kings 6 Online | And the sons of the prophets said unto Elisha, Behold now, the place where we dwell with thee is too strait for us...
+description: "2 Kings 6 (KJV): And the sons of the prophets said unto Elisha, Behold now, the place where we dwell with thee is too strait for us..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 2 KJV | Read the Bible Online"
+title: "Deuteronomy 2"
 linkTitle: "2"
-description: >
-  Read Deuteronomy 2 Online | Then we turned, and took our journey into the wilderness by the way of the Red sea, as the LORD spake unto me: and we compassed mount Seir many days...
+description: "Deuteronomy 2 (KJV): Then we turned, and took our journey into the wilderness by the way of the Red sea, as the LORD spake unto me: and we compassed mount Seir many days..."
 weight: 2
 ---
 

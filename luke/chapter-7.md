@@ -1,8 +1,7 @@
 ---
-title: "Luke 7 KJV | Read the Bible Online"
+title: "Luke 7"
 linkTitle: "7"
-description: >
-  Read Luke 7 Online | Now when he had ended all his sayings in the audience of the people, he entered into Capernaum...
+description: "Luke 7 (KJV): Now when he had ended all his sayings in the audience of the people, he entered into Capernaum..."
 weight: 7
 ---
 

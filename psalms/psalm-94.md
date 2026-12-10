@@ -1,8 +1,7 @@
 ---
-title: "Psalm 94 KJV | Read the Bible Online"
+title: "Psalm 94"
 linkTitle: "94"
-description: >
-  Read Psalm 94 Online | O LORD God, to whom vengeance belongeth; O God, to whom vengeance belongeth, shew thyself...
+description: "Psalm 94 (KJV): O LORD God, to whom vengeance belongeth; O God, to whom vengeance belongeth, shew thyself..."
 weight: 94
 ---
 

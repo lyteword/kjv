@@ -1,8 +1,7 @@
 ---
-title: "Psalm 120 KJV | Read the Bible Online"
+title: "Psalm 120"
 linkTitle: "120"
-description: >
-  Read Psalm 120 Online | In my distress I cried unto the LORD, and he heard me...
+description: "Psalm 120 (KJV): In my distress I cried unto the LORD, and he heard me..."
 weight: 120
 ---
 

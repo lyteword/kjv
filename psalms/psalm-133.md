@@ -1,8 +1,7 @@
 ---
-title: "Psalm 133 KJV | Read the Bible Online"
+title: "Psalm 133"
 linkTitle: "133"
-description: >
-  Read Psalm 133 Online | Behold, how good and how pleasant *it is* for brethren to dwell together in unity...
+description: "Psalm 133 (KJV): Behold, how good and how pleasant it is for brethren to dwell together in unity..."
 weight: 133
 ---
 

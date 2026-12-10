@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 11 KJV | Read the Bible Online"
+title: "2 Chronicles 11"
 linkTitle: "11"
-description: >
-  Read 2 Chronicles 11 Online | And when Rehoboam was come to Jerusalem, he gathered of the house of Judah and Benjamin an hundred and fourscore thousand chosen *men*, which were warriors, to fight against Israel, that he might bring the kingdom again to Rehoboam...
+description: "2 Chronicles 11 (KJV): And when Rehoboam was come to Jerusalem, he gathered of the house of Judah and Benjamin an hundred and fourscore thousand chosen men, which were warriors, to fight against Israel, that he might bring the kingdom again to Rehoboam..."
 weight: 11
 ---
 

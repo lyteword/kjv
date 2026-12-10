@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 17 KJV | Read the Bible Online"
+title: "2 Samuel 17"
 linkTitle: "17"
-description: >
-  Read 2 Samuel 17 Online | Moreover Ahithophel said unto Absalom, Let me now choose out twelve thousand men, and I will arise and pursue after David this night...
+description: "2 Samuel 17 (KJV): Moreover Ahithophel said unto Absalom, Let me now choose out twelve thousand men, and I will arise and pursue after David this night..."
 weight: 17
 ---
 

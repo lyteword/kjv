@@ -1,8 +1,7 @@
 ---
-title: "Psalm 86 KJV | Read the Bible Online"
+title: "Psalm 86"
 linkTitle: "86"
-description: >
-  Read Psalm 86 Online | Bow down thine ear, O LORD, hear me: for I *am* poor and needy...
+description: "Psalm 86 (KJV): Bow down thine ear, O LORD, hear me: for I am poor and needy..."
 weight: 86
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "John 8 KJV | Read the Bible Online"
+title: "John 8"
 linkTitle: "8"
-description: >
-  Read John 8 Online | Jesus went unto the mount of Olives...
+description: "John 8 (KJV): Jesus went unto the mount of Olives..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Daniel 11 KJV | Read the Bible Online"
+title: "Daniel 11"
 linkTitle: "11"
-description: >
-  Read Daniel 11 Online | Also I in the first year of Darius the Mede, *even* I, stood to confirm and to strengthen him...
+description: "Daniel 11 (KJV): Also I in the first year of Darius the Mede, even I, stood to confirm and to strengthen him..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 43 KJV | Read the Bible Online"
+title: "Psalm 43"
 linkTitle: "43"
-description: >
-  Read Psalm 43 Online | Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man...
+description: "Psalm 43 (KJV): Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man..."
 weight: 43
 ---
 

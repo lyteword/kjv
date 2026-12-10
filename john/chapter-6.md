@@ -1,8 +1,7 @@
 ---
-title: "John 6 KJV | Read the Bible Online"
+title: "John 6"
 linkTitle: "6"
-description: >
-  Read John 6 Online | After these things Jesus went over the sea of Galilee, which is *the sea* of Tiberias...
+description: "John 6 (KJV): After these things Jesus went over the sea of Galilee, which is the sea of Tiberias..."
 weight: 6
 ---
 

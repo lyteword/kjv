@@ -1,8 +1,7 @@
 ---
-title: "Psalm 79 KJV | Read the Bible Online"
+title: "Psalm 79"
 linkTitle: "79"
-description: >
-  Read Psalm 79 Online | O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps...
+description: "Psalm 79 (KJV): O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps..."
 weight: 79
 ---
 

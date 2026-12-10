@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 13 KJV | Read the Bible Online"
+title: "Leviticus 13"
 linkTitle: "13"
-description: >
-  Read Leviticus 13 Online | And the LORD spake unto Moses and Aaron, saying...
+description: "Leviticus 13 (KJV): And the LORD spake unto Moses and Aaron, saying..."
 weight: 13
 ---
 

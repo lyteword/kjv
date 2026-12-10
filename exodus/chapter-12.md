@@ -1,8 +1,7 @@
 ---
-title: "Exodus 12 KJV | Read the Bible Online"
+title: "Exodus 12"
 linkTitle: "12"
-description: >
-  Read Exodus 12 Online | And the LORD spake unto Moses and Aaron in the land of Egypt, saying...
+description: "Exodus 12 (KJV): And the LORD spake unto Moses and Aaron in the land of Egypt, saying..."
 weight: 12
 ---
 

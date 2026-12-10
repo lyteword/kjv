@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 20 KJV | Read the Bible Online"
+title: "Isaiah 20"
 linkTitle: "20"
-description: >
-  Read Isaiah 20 Online | In the year that Tartan came unto Ashdod, (when Sargon the king of Assyria sent him,) and fought against Ashdod, and took it...
+description: "Isaiah 20 (KJV): In the year that Tartan came unto Ashdod, (when Sargon the king of Assyria sent him,) and fought against Ashdod, and took it..."
 weight: 20
 ---
 

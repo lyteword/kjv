@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 22 KJV | Read the Bible Online"
+title: "Deuteronomy 22"
 linkTitle: "22"
-description: >
-  Read Deuteronomy 22 Online | Thou shalt not see thy brother’s ox or his sheep go astray, and hide thyself from them: thou shalt in any case bring them again unto thy brother...
+description: "Deuteronomy 22 (KJV): Thou shalt not see thy brother’s ox or his sheep go astray, and hide thyself from them: thou shalt in any case bring them again unto thy brother..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 69 KJV | Read the Bible Online"
+title: "Psalm 69"
 linkTitle: "69"
-description: >
-  Read Psalm 69 Online | Save me, O God; for the waters are come in unto *my* soul...
+description: "Psalm 69 (KJV): Save me, O God; for the waters are come in unto my soul..."
 weight: 69
 ---
 

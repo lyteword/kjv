@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 24 KJV | Read the Bible Online"
+title: "1 Chronicles 24"
 linkTitle: "24"
-description: >
-  Read 1 Chronicles 24 Online | Now *these are* the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar...
+description: "1 Chronicles 24 (KJV): Now these are the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar..."
 weight: 24
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 12 KJV | Read the Bible Online"
+title: "Proverbs 12"
 linkTitle: "12"
-description: >
-  Read Proverbs 12 Online | Whoso loveth instruction loveth knowledge: but he that hateth reproof *is* brutish...
+description: "Proverbs 12 (KJV): Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish..."
 weight: 12
 ---
 

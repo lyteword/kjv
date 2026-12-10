@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 10 KJV | Read the Bible Online"
+title: "Ecclesiastes 10"
 linkTitle: "10"
-description: >
-  Read Ecclesiastes 10 Online | Dead flies cause the ointment of the apothecary to send forth a stinking savour: *so doth* a little folly him that is in reputation for wisdom *and* honour...
+description: "Ecclesiastes 10 (KJV): Dead flies cause the ointment of the apothecary to send forth a stinking savour: so doth a little folly him that is in reputation for wisdom and honour..."
 weight: 10
 ---
 

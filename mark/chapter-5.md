@@ -1,8 +1,7 @@
 ---
-title: "Mark 5 KJV | Read the Bible Online"
+title: "Mark 5"
 linkTitle: "5"
-description: >
-  Read Mark 5 Online | And they came over unto the other side of the sea, into the country of the Gadarenes...
+description: "Mark 5 (KJV): And they came over unto the other side of the sea, into the country of the Gadarenes..."
 weight: 5
 ---
 

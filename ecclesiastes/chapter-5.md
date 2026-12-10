@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 5 KJV | Read the Bible Online"
+title: "Ecclesiastes 5"
 linkTitle: "5"
-description: >
-  Read Ecclesiastes 5 Online | Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil...
+description: "Ecclesiastes 5 (KJV): Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil..."
 weight: 5
 ---
 

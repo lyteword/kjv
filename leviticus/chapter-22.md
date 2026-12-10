@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 22 KJV | Read the Bible Online"
+title: "Leviticus 22"
 linkTitle: "22"
-description: >
-  Read Leviticus 22 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 22 (KJV): And the LORD spake unto Moses, saying..."
 weight: 22
 ---
 

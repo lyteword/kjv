@@ -1,8 +1,7 @@
 ---
-title: "Psalm 92 KJV | Read the Bible Online"
+title: "Psalm 92"
 linkTitle: "92"
-description: >
-  Read Psalm 92 Online | *It is a* good *thing* to give thanks unto the LORD, and to sing praises unto thy name, O most High...
+description: "Psalm 92 (KJV): It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High..."
 weight: 92
 ---
 

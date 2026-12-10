@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 8 KJV | Read the Bible Online"
+title: "Jeremiah 8"
 linkTitle: "8"
-description: >
-  Read Jeremiah 8 Online | At that time, saith the LORD, they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves...
+description: "Jeremiah 8 (KJV): At that time, saith the LORD, they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves..."
 weight: 8
 ---
 

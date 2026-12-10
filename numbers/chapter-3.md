@@ -1,8 +1,7 @@
 ---
-title: "Numbers 3 KJV | Read the Bible Online"
+title: "Numbers 3"
 linkTitle: "3"
-description: >
-  Read Numbers 3 Online | These also *are* the generations of Aaron and Moses in the day *that* the LORD spake with Moses in mount Sinai...
+description: "Numbers 3 (KJV): These also are the generations of Aaron and Moses in the day that the LORD spake with Moses in mount Sinai..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 19 KJV | Read the Bible Online"
+title: "1 Kings 19"
 linkTitle: "19"
-description: >
-  Read 1 Kings 19 Online | And Ahab told Jezebel all that Elijah had done, and withal how he had slain all the prophets with the sword...
+description: "1 Kings 19 (KJV): And Ahab told Jezebel all that Elijah had done, and withal how he had slain all the prophets with the sword..."
 weight: 19
 ---
 

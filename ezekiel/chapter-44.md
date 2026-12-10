@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 44 KJV | Read the Bible Online"
+title: "Ezekiel 44"
 linkTitle: "44"
-description: >
-  Read Ezekiel 44 Online | Then he brought me back the way of the gate of the outward sanctuary which looketh toward the east; and it *was* shut...
+description: "Ezekiel 44 (KJV): Then he brought me back the way of the gate of the outward sanctuary which looketh toward the east; and it was shut..."
 weight: 44
 ---
 

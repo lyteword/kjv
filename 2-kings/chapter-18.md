@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 18 KJV | Read the Bible Online"
+title: "2 Kings 18"
 linkTitle: "18"
-description: >
-  Read 2 Kings 18 Online | Now it came to pass in the third year of Hoshea son of Elah king of Israel, *that* Hezekiah the son of Ahaz king of Judah began to reign...
+description: "2 Kings 18 (KJV): Now it came to pass in the third year of Hoshea son of Elah king of Israel, that Hezekiah the son of Ahaz king of Judah began to reign..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 142 KJV | Read the Bible Online"
+title: "Psalm 142"
 linkTitle: "142"
-description: >
-  Read Psalm 142 Online | I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication...
+description: "Psalm 142 (KJV): I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication..."
 weight: 142
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 2 KJV | Read the Bible Online"
+title: "Song of Solomon 2"
 linkTitle: "2"
-description: >
-  Read Song Of Solomon 2 Online | I *am* the rose of Sharon, *and* the lily of the valleys...
+description: "Song of Solomon 2 (KJV): I am the rose of Sharon, and the lily of the valleys..."
 weight: 2
 ---
 

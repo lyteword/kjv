@@ -1,8 +1,7 @@
 ---
-title: "Luke 24 KJV | Read the Bible Online"
+title: "Luke 24"
 linkTitle: "24"
-description: >
-  Read Luke 24 Online | Now upon the first *day* of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain *others* with them...
+description: "Luke 24 (KJV): Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them..."
 weight: 24
 ---
 

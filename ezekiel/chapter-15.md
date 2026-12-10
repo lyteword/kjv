@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 15 KJV | Read the Bible Online"
+title: "Ezekiel 15"
 linkTitle: "15"
-description: >
-  Read Ezekiel 15 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 15 (KJV): And the word of the LORD came unto me, saying..."
 weight: 15
 ---
 

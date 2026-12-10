@@ -1,8 +1,7 @@
 ---
-title: "Luke 19 KJV | Read the Bible Online"
+title: "Luke 19"
 linkTitle: "19"
-description: >
-  Read Luke 19 Online | And *Jesus* entered and passed through Jericho...
+description: "Luke 19 (KJV): And Jesus entered and passed through Jericho..."
 weight: 19
 ---
 

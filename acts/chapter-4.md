@@ -1,8 +1,7 @@
 ---
-title: "Acts 4 KJV | Read the Bible Online"
+title: "Acts 4"
 linkTitle: "4"
-description: >
-  Read Acts 4 Online | And as they spake unto the people, the priests, and the captain of the temple, and the Sadducees, came upon them...
+description: "Acts 4 (KJV): And as they spake unto the people, the priests, and the captain of the temple, and the Sadducees, came upon them..."
 weight: 4
 ---
 

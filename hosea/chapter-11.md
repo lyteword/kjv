@@ -1,8 +1,7 @@
 ---
-title: "Hosea 11 KJV | Read the Bible Online"
+title: "Hosea 11"
 linkTitle: "11"
-description: >
-  Read Hosea 11 Online | When Israel *was* a child, then I loved him, and called my son out of Egypt...
+description: "Hosea 11 (KJV): When Israel was a child, then I loved him, and called my son out of Egypt..."
 weight: 11
 ---
 

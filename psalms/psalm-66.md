@@ -1,8 +1,7 @@
 ---
-title: "Psalm 66 KJV | Read the Bible Online"
+title: "Psalm 66"
 linkTitle: "66"
-description: >
-  Read Psalm 66 Online | Make a joyful noise unto God, all ye lands...
+description: "Psalm 66 (KJV): Make a joyful noise unto God, all ye lands..."
 weight: 66
 ---
 

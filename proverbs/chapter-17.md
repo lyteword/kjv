@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 17 KJV | Read the Bible Online"
+title: "Proverbs 17"
 linkTitle: "17"
-description: >
-  Read Proverbs 17 Online | Better *is* a dry morsel, and quietness therewith, than an house full of sacrifices *with* strife...
+description: "Proverbs 17 (KJV): Better is a dry morsel, and quietness therewith, than an house full of sacrifices with strife..."
 weight: 17
 ---
 

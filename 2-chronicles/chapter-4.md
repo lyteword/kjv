@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 4 KJV | Read the Bible Online"
+title: "2 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 2 Chronicles 4 Online | Moreover he made an altar of brass, twenty cubits the length thereof, and twenty cubits the breadth thereof, and ten cubits the height thereof...
+description: "2 Chronicles 4 (KJV): Moreover he made an altar of brass, twenty cubits the length thereof, and twenty cubits the breadth thereof, and ten cubits the height thereof..."
 weight: 4
 ---
 

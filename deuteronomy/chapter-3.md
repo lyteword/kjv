@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 3 KJV | Read the Bible Online"
+title: "Deuteronomy 3"
 linkTitle: "3"
-description: >
-  Read Deuteronomy 3 Online | Then we turned, and went up the way to Bashan: and Og the king of Bashan came out against us, he and all his people, to battle at Edrei...
+description: "Deuteronomy 3 (KJV): Then we turned, and went up the way to Bashan: and Og the king of Bashan came out against us, he and all his people, to battle at Edrei..."
 weight: 3
 ---
 

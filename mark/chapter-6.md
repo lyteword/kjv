@@ -1,8 +1,7 @@
 ---
-title: "Mark 6 KJV | Read the Bible Online"
+title: "Mark 6"
 linkTitle: "6"
-description: >
-  Read Mark 6 Online | And he went out from thence, and came into his own country; and his disciples follow him...
+description: "Mark 6 (KJV): And he went out from thence, and came into his own country; and his disciples follow him..."
 weight: 6
 ---
 

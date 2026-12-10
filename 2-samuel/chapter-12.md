@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 12 KJV | Read the Bible Online"
+title: "2 Samuel 12"
 linkTitle: "12"
-description: >
-  Read 2 Samuel 12 Online | And the LORD sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor...
+description: "2 Samuel 12 (KJV): And the LORD sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor..."
 weight: 12
 ---
 

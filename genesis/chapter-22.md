@@ -1,8 +1,7 @@
 ---
-title: "Genesis 22 KJV | Read the Bible Online"
+title: "Genesis 22"
 linkTitle: "22"
-description: >
-  Read Genesis 22 Online | And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, *here* I *am*...
+description: "Genesis 22 (KJV): And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am..."
 weight: 22
 ---
 

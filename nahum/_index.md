@@ -1,16 +1,8 @@
 ---
-title: "Nahum KJV | Read the Bible Online"
+title: "Nahum"
 linkTitle: "Nahum"
+description: "Read Nahum in the King James Version (KJV)."
+group: "Old Testament"
 weight: 34
-description: >
-  Read Nahum from the King James Version (KJV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Nahum
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< /cards >}}

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 2 KJV | Read the Bible Online"
+title: "1 Chronicles 2"
 linkTitle: "2"
-description: >
-  Read 1 Chronicles 2 Online | These *are* the sons of Israel; Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun...
+description: "1 Chronicles 2 (KJV): These are the sons of Israel; Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun..."
 weight: 2
 ---
 

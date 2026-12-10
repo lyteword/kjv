@@ -1,8 +1,7 @@
 ---
-title: "Jonah 4 KJV | Read the Bible Online"
+title: "Jonah 4"
 linkTitle: "4"
-description: >
-  Read Jonah 4 Online | But it displeased Jonah exceedingly, and he was very angry...
+description: "Jonah 4 (KJV): But it displeased Jonah exceedingly, and he was very angry..."
 weight: 4
 ---
 

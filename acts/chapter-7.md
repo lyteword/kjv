@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 KJV | Read the Bible Online"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Read Acts 7 Online | Then said the high priest, Are these things so...
+description: "Acts 7 (KJV): Then said the high priest, Are these things so..."
 weight: 7
 ---
 

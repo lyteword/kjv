@@ -1,8 +1,7 @@
 ---
-title: "Judges 9 KJV | Read the Bible Online"
+title: "Judges 9"
 linkTitle: "9"
-description: >
-  Read Judges 9 Online | And Abimelech the son of Jerubbaal went to Shechem unto his mother’s brethren, and communed with them, and with all the family of the house of his mother’s father, saying...
+description: "Judges 9 (KJV): And Abimelech the son of Jerubbaal went to Shechem unto his mother’s brethren, and communed with them, and with all the family of the house of his mother’s father, saying..."
 weight: 9
 ---
 

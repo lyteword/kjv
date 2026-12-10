@@ -1,8 +1,7 @@
 ---
-title: "Job 42 KJV | Read the Bible Online"
+title: "Job 42"
 linkTitle: "42"
-description: >
-  Read Job 42 Online | Then Job answered the LORD, and said...
+description: "Job 42 (KJV): Then Job answered the LORD, and said..."
 weight: 42
 ---
 

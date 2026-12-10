@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 1 KJV | Read the Bible Online"
+title: "Leviticus 1"
 linkTitle: "1"
-description: >
-  Read Leviticus 1 Online | And the LORD called unto Moses, and spake unto him out of the tabernacle of the congregation, saying...
+description: "Leviticus 1 (KJV): And the LORD called unto Moses, and spake unto him out of the tabernacle of the congregation, saying..."
 weight: 1
 ---
 

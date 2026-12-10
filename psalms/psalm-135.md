@@ -1,8 +1,7 @@
 ---
-title: "Psalm 135 KJV | Read the Bible Online"
+title: "Psalm 135"
 linkTitle: "135"
-description: >
-  Read Psalm 135 Online | Praise ye the LORD. Praise ye the name of the LORD; praise *him*, O ye servants of the LORD...
+description: "Psalm 135 (KJV): Praise ye the LORD. Praise ye the name of the LORD; praise him, O ye servants of the LORD..."
 weight: 135
 ---
 

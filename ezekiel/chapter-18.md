@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 18 KJV | Read the Bible Online"
+title: "Ezekiel 18"
 linkTitle: "18"
-description: >
-  Read Ezekiel 18 Online | The word of the LORD came unto me again, saying...
+description: "Ezekiel 18 (KJV): The word of the LORD came unto me again, saying..."
 weight: 18
 ---
 

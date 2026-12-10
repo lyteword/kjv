@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 KJV | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | Give ear to my words, O LORD, consider my meditation...
+description: "Psalm 5 (KJV): Give ear to my words, O LORD, consider my meditation..."
 weight: 5
 ---
 

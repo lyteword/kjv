@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 1 KJV | Read the Bible Online"
+title: "Habakkuk 1"
 linkTitle: "1"
-description: >
-  Read Habakkuk 1 Online | The burden which Habakkuk the prophet did see...
+description: "Habakkuk 1 (KJV): The burden which Habakkuk the prophet did see..."
 weight: 1
 ---
 

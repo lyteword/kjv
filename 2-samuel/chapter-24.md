@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 24 KJV | Read the Bible Online"
+title: "2 Samuel 24"
 linkTitle: "24"
-description: >
-  Read 2 Samuel 24 Online | And again the anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah...
+description: "2 Samuel 24 (KJV): And again the anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah..."
 weight: 24
 ---
 

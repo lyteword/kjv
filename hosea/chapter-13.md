@@ -1,8 +1,7 @@
 ---
-title: "Hosea 13 KJV | Read the Bible Online"
+title: "Hosea 13"
 linkTitle: "13"
-description: >
-  Read Hosea 13 Online | When Ephraim spake trembling, he exalted himself in Israel; but when he offended in Baal, he died...
+description: "Hosea 13 (KJV): When Ephraim spake trembling, he exalted himself in Israel; but when he offended in Baal, he died..."
 weight: 13
 ---
 

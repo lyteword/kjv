@@ -1,8 +1,7 @@
 ---
-title: "Psalm 137 KJV | Read the Bible Online"
+title: "Psalm 137"
 linkTitle: "137"
-description: >
-  Read Psalm 137 Online | By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion...
+description: "Psalm 137 (KJV): By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion..."
 weight: 137
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 36 KJV | Read the Bible Online"
+title: "Exodus 36"
 linkTitle: "36"
-description: >
-  Read Exodus 36 Online | Then wrought Bezaleel and Aholiab, and every wise hearted man, in whom the LORD put wisdom and understanding to know how to work all manner of work for the service of the sanctuary, according to all that the LORD had commanded...
+description: "Exodus 36 (KJV): Then wrought Bezaleel and Aholiab, and every wise hearted man, in whom the LORD put wisdom and understanding to know how to work all manner of work for the service of the sanctuary, according to all that the LORD had commanded..."
 weight: 36
 ---
 

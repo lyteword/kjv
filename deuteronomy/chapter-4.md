@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 4 KJV | Read the Bible Online"
+title: "Deuteronomy 4"
 linkTitle: "4"
-description: >
-  Read Deuteronomy 4 Online | Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do *them*, that ye may live, and go in and possess the land which the LORD God of your fathers giveth you...
+description: "Deuteronomy 4 (KJV): Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the LORD God of your fathers giveth you..."
 weight: 4
 ---
 

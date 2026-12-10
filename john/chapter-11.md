@@ -1,8 +1,7 @@
 ---
-title: "John 11 KJV | Read the Bible Online"
+title: "John 11"
 linkTitle: "11"
-description: >
-  Read John 11 Online | Now a certain *man* was sick, *named* Lazarus, of Bethany, the town of Mary and her sister Martha...
+description: "John 11 (KJV): Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 22 KJV | Read the Bible Online"
+title: "1 Samuel 22"
 linkTitle: "22"
-description: >
-  Read 1 Samuel 22 Online | David therefore departed thence, and escaped to the cave Adullam: and when his brethren and all his father’s house heard *it*, they went down thither to him...
+description: "1 Samuel 22 (KJV): David therefore departed thence, and escaped to the cave Adullam: and when his brethren and all his father’s house heard it, they went down thither to him..."
 weight: 22
 ---
 

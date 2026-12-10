@@ -1,8 +1,7 @@
 ---
-title: "Psalm 32 KJV | Read the Bible Online"
+title: "Psalm 32"
 linkTitle: "32"
-description: >
-  Read Psalm 32 Online | Blessed *is he whose* transgression *is* forgiven, *whose* sin *is* covered...
+description: "Psalm 32 (KJV): Blessed is he whose transgression is forgiven, whose sin is covered..."
 weight: 32
 ---
 

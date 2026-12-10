@@ -1,8 +1,7 @@
 ---
-title: "Psalm 99 KJV | Read the Bible Online"
+title: "Psalm 99"
 linkTitle: "99"
-description: >
-  Read Psalm 99 Online | The LORD reigneth; let the people tremble: he sitteth *between* the cherubims; let the earth be moved...
+description: "Psalm 99 (KJV): The LORD reigneth; let the people tremble: he sitteth between the cherubims; let the earth be moved..."
 weight: 99
 ---
 

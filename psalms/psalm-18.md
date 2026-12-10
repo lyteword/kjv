@@ -1,8 +1,7 @@
 ---
-title: "Psalm 18 KJV | Read the Bible Online"
+title: "Psalm 18"
 linkTitle: "18"
-description: >
-  Read Psalm 18 Online | I will love thee, O LORD, my strength...
+description: "Psalm 18 (KJV): I will love thee, O LORD, my strength..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Obadiah 1 KJV | Read the Bible Online"
+title: "Obadiah 1"
 linkTitle: "1"
-description: >
-  Read Obadiah 1 Online | The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle...
+description: "Obadiah 1 (KJV): The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle..."
 weight: 1
 ---
 

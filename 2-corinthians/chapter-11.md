@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 11 KJV | Read the Bible Online"
+title: "2 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 2 Corinthians 11 Online | Would to God ye could bear with me a little in *my* folly: and indeed bear with me...
+description: "2 Corinthians 11 (KJV): Would to God ye could bear with me a little in my folly: and indeed bear with me..."
 weight: 11
 ---
 

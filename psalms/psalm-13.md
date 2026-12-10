@@ -1,8 +1,7 @@
 ---
-title: "Psalm 13 KJV | Read the Bible Online"
+title: "Psalm 13"
 linkTitle: "13"
-description: >
-  Read Psalm 13 Online | How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me...
+description: "Psalm 13 (KJV): How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me..."
 weight: 13
 ---
 

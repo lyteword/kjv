@@ -1,8 +1,7 @@
 ---
-title: "Job 4 KJV | Read the Bible Online"
+title: "Job 4"
 linkTitle: "4"
-description: >
-  Read Job 4 Online | Then Eliphaz the Temanite answered and said...
+description: "Job 4 (KJV): Then Eliphaz the Temanite answered and said..."
 weight: 4
 ---
 

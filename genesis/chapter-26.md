@@ -1,8 +1,7 @@
 ---
-title: "Genesis 26 KJV | Read the Bible Online"
+title: "Genesis 26"
 linkTitle: "26"
-description: >
-  Read Genesis 26 Online | And there was a famine in the land, beside the first famine that was in the days of Abraham. And Isaac went unto Abimelech king of the Philistines unto Gerar...
+description: "Genesis 26 (KJV): And there was a famine in the land, beside the first famine that was in the days of Abraham. And Isaac went unto Abimelech king of the Philistines unto Gerar..."
 weight: 26
 ---
 

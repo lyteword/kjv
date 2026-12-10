@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 10 KJV | Read the Bible Online"
+title: "Proverbs 10"
 linkTitle: "10"
-description: >
-  Read Proverbs 10 Online | The proverbs of Solomon. A wise son maketh a glad father: but a foolish son *is* the heaviness of his mother...
+description: "Proverbs 10 (KJV): The proverbs of Solomon. A wise son maketh a glad father: but a foolish son is the heaviness of his mother..."
 weight: 10
 ---
 

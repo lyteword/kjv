@@ -1,8 +1,7 @@
 ---
-title: "Genesis 42 KJV | Read the Bible Online"
+title: "Genesis 42"
 linkTitle: "42"
-description: >
-  Read Genesis 42 Online | Now when Jacob saw that there was corn in Egypt, Jacob said unto his sons, Why do ye look one upon another...
+description: "Genesis 42 (KJV): Now when Jacob saw that there was corn in Egypt, Jacob said unto his sons, Why do ye look one upon another..."
 weight: 42
 ---
 

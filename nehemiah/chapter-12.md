@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 12 KJV | Read the Bible Online"
+title: "Nehemiah 12"
 linkTitle: "12"
-description: >
-  Read Nehemiah 12 Online | Now these *are* the priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua: Seraiah, Jeremiah, Ezra...
+description: "Nehemiah 12 (KJV): Now these are the priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua: Seraiah, Jeremiah, Ezra..."
 weight: 12
 ---
 

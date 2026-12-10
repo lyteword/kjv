@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 KJV | Read the Bible Online"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Read Psalm 65 Online | Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed...
+description: "Psalm 65 (KJV): Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed..."
 weight: 65
 ---
 

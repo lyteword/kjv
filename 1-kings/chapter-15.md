@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 15 KJV | Read the Bible Online"
+title: "1 Kings 15"
 linkTitle: "15"
-description: >
-  Read 1 Kings 15 Online | Now in the eighteenth year of king Jeroboam the son of Nebat reigned Abijam over Judah...
+description: "1 Kings 15 (KJV): Now in the eighteenth year of king Jeroboam the son of Nebat reigned Abijam over Judah..."
 weight: 15
 ---
 

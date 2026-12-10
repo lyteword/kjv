@@ -1,8 +1,7 @@
 ---
-title: "Revelation 20 KJV | Read the Bible Online"
+title: "Revelation 20"
 linkTitle: "20"
-description: >
-  Read Revelation 20 Online | And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand...
+description: "Revelation 20 (KJV): And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand..."
 weight: 20
 ---
 

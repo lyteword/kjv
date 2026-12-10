@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 18 KJV | Read the Bible Online"
+title: "1 Kings 18"
 linkTitle: "18"
-description: >
-  Read 1 Kings 18 Online | And it came to pass *after* many days, that the word of the LORD came to Elijah in the third year, saying, Go, shew thyself unto Ahab; and I will send rain upon the earth...
+description: "1 Kings 18 (KJV): And it came to pass after many days, that the word of the LORD came to Elijah in the third year, saying, Go, shew thyself unto Ahab; and I will send rain upon the earth..."
 weight: 18
 ---
 

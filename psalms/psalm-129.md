@@ -1,8 +1,7 @@
 ---
-title: "Psalm 129 KJV | Read the Bible Online"
+title: "Psalm 129"
 linkTitle: "129"
-description: >
-  Read Psalm 129 Online | Many a time have they afflicted me from my youth, may Israel now say...
+description: "Psalm 129 (KJV): Many a time have they afflicted me from my youth, may Israel now say..."
 weight: 129
 ---
 

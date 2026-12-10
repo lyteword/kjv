@@ -1,8 +1,7 @@
 ---
-title: "Revelation 12 KJV | Read the Bible Online"
+title: "Revelation 12"
 linkTitle: "12"
-description: >
-  Read Revelation 12 Online | And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars...
+description: "Revelation 12 (KJV): And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars..."
 weight: 12
 ---
 

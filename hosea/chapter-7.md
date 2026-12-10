@@ -1,8 +1,7 @@
 ---
-title: "Hosea 7 KJV | Read the Bible Online"
+title: "Hosea 7"
 linkTitle: "7"
-description: >
-  Read Hosea 7 Online | When I would have healed Israel, then the iniquity of Ephraim was discovered, and the wickedness of Samaria: for they commit falsehood; and the thief cometh in, *and* the troop of robbers spoileth without...
+description: "Hosea 7 (KJV): When I would have healed Israel, then the iniquity of Ephraim was discovered, and the wickedness of Samaria: for they commit falsehood; and the thief cometh in, and the troop of robbers spoileth without..."
 weight: 7
 ---
 

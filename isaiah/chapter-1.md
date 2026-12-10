@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 1 KJV | Read the Bible Online"
+title: "Isaiah 1"
 linkTitle: "1"
-description: >
-  Read Isaiah 1 Online | The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, *and* Hezekiah, kings of Judah...
+description: "Isaiah 1 (KJV): The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah..."
 weight: 1
 ---
 

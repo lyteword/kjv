@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 3 KJV | Read the Bible Online"
+title: "1 Chronicles 3"
 linkTitle: "3"
-description: >
-  Read 1 Chronicles 3 Online | Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess...
+description: "1 Chronicles 3 (KJV): Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess..."
 weight: 3
 ---
 

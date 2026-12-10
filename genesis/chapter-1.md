@@ -1,8 +1,7 @@
 ---
-title: "Genesis 1 KJV | Read the Bible Online"
+title: "Genesis 1"
 linkTitle: "1"
-description: >
-  Read Genesis 1 Online | In the beginning God created the heaven and the earth...
+description: "Genesis 1 (KJV): In the beginning God created the heaven and the earth..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 2 KJV | Read the Bible Online"
+title: "Isaiah 2"
 linkTitle: "2"
-description: >
-  Read Isaiah 2 Online | The word that Isaiah the son of Amoz saw concerning Judah and Jerusalem...
+description: "Isaiah 2 (KJV): The word that Isaiah the son of Amoz saw concerning Judah and Jerusalem..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 118 KJV | Read the Bible Online"
+title: "Psalm 118"
 linkTitle: "118"
-description: >
-  Read Psalm 118 Online | O give thanks unto the LORD; for *he is* good: because his mercy *endureth* for ever...
+description: "Psalm 118 (KJV): O give thanks unto the LORD; for he is good: because his mercy endureth for ever..."
 weight: 118
 ---
 

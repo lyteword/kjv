@@ -1,8 +1,7 @@
 ---
-title: "Exodus 40 KJV | Read the Bible Online"
+title: "Exodus 40"
 linkTitle: "40"
-description: >
-  Read Exodus 40 Online | And the LORD spake unto Moses, saying...
+description: "Exodus 40 (KJV): And the LORD spake unto Moses, saying..."
 weight: 40
 ---
 

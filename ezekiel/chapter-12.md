@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 12 KJV | Read the Bible Online"
+title: "Ezekiel 12"
 linkTitle: "12"
-description: >
-  Read Ezekiel 12 Online | The word of the LORD also came unto me, saying...
+description: "Ezekiel 12 (KJV): The word of the LORD also came unto me, saying..."
 weight: 12
 ---
 

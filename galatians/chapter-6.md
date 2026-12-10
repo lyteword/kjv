@@ -1,8 +1,7 @@
 ---
-title: "Galatians 6 KJV | Read the Bible Online"
+title: "Galatians 6"
 linkTitle: "6"
-description: >
-  Read Galatians 6 Online | Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted...
+description: "Galatians 6 (KJV): Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted..."
 weight: 6
 ---
 

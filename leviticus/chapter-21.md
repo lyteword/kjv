@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 21 KJV | Read the Bible Online"
+title: "Leviticus 21"
 linkTitle: "21"
-description: >
-  Read Leviticus 21 Online | And the LORD said unto Moses, Speak unto the priests the sons of Aaron, and say unto them, There shall none be defiled for the dead among his people...
+description: "Leviticus 21 (KJV): And the LORD said unto Moses, Speak unto the priests the sons of Aaron, and say unto them, There shall none be defiled for the dead among his people..."
 weight: 21
 ---
 

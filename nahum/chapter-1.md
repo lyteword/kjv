@@ -1,8 +1,7 @@
 ---
-title: "Nahum 1 KJV | Read the Bible Online"
+title: "Nahum 1"
 linkTitle: "1"
-description: >
-  Read Nahum 1 Online | The burden of Nineveh. The book of the vision of Nahum the Elkoshite...
+description: "Nahum 1 (KJV): The burden of Nineveh. The book of the vision of Nahum the Elkoshite..."
 weight: 1
 ---
 

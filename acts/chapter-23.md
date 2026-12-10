@@ -1,8 +1,7 @@
 ---
-title: "Acts 23 KJV | Read the Bible Online"
+title: "Acts 23"
 linkTitle: "23"
-description: >
-  Read Acts 23 Online | And Paul, earnestly beholding the council, said, Men *and* brethren, I have lived in all good conscience before God until this day...
+description: "Acts 23 (KJV): And Paul, earnestly beholding the council, said, Men and brethren, I have lived in all good conscience before God until this day..."
 weight: 23
 ---
 

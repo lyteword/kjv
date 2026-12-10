@@ -1,8 +1,7 @@
 ---
-title: "Psalm 17 KJV | Read the Bible Online"
+title: "Psalm 17"
 linkTitle: "17"
-description: >
-  Read Psalm 17 Online | Hear the right, O LORD, attend unto my cry, give ear unto my prayer, *that goeth* not out of feigned lips...
+description: "Psalm 17 (KJV): Hear the right, O LORD, attend unto my cry, give ear unto my prayer, that goeth not out of feigned lips..."
 weight: 17
 ---
 

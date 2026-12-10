@@ -1,8 +1,7 @@
 ---
-title: "Psalm 106 KJV | Read the Bible Online"
+title: "Psalm 106"
 linkTitle: "106"
-description: >
-  Read Psalm 106 Online | Praise ye the LORD. O give thanks unto the LORD; for *he is* good: for his mercy *endureth* for ever...
+description: "Psalm 106 (KJV): Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever..."
 weight: 106
 ---
 

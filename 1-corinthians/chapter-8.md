@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 8 KJV | Read the Bible Online"
+title: "1 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 1 Corinthians 8 Online | Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth...
+description: "1 Corinthians 8 (KJV): Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth..."
 weight: 8
 ---
 

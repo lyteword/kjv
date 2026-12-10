@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 13 KJV | Read the Bible Online"
+title: "Zechariah 13"
 linkTitle: "13"
-description: >
-  Read Zechariah 13 Online | In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness...
+description: "Zechariah 13 (KJV): In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness..."
 weight: 13
 ---
 

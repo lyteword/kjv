@@ -1,8 +1,7 @@
 ---
-title: "Psalm 54 KJV | Read the Bible Online"
+title: "Psalm 54"
 linkTitle: "54"
-description: >
-  Read Psalm 54 Online | Save me, O God, by thy name, and judge me by thy strength...
+description: "Psalm 54 (KJV): Save me, O God, by thy name, and judge me by thy strength..."
 weight: 54
 ---
 

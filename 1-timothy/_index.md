@@ -1,19 +1,8 @@
 ---
-title: "1 Timothy KJV | Read the Bible Online"
+title: "1 Timothy"
 linkTitle: "1 Timothy"
+description: "Read 1 Timothy in the King James Version (KJV)."
+group: "New Testament"
 weight: 54
-description: >
-  Read 1 Timothy from the King James Version (KJV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# 1 Timothy
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< card link="./chapter-4" title="Chapter 4" icon="book-open" >}}
-{{< card link="./chapter-5" title="Chapter 5" icon="book-open" >}}
-{{< card link="./chapter-6" title="Chapter 6" icon="book-open" >}}
-{{< /cards >}}

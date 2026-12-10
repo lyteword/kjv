@@ -1,8 +1,7 @@
 ---
-title: "Job 1 KJV | Read the Bible Online"
+title: "Job 1"
 linkTitle: "1"
-description: >
-  Read Job 1 Online | There was a man in the land of Uz, whose name *was* Job; and that man was perfect and upright, and one that feared God, and eschewed evil...
+description: "Job 1 (KJV): There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil..."
 weight: 1
 ---
 

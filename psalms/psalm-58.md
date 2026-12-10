@@ -1,8 +1,7 @@
 ---
-title: "Psalm 58 KJV | Read the Bible Online"
+title: "Psalm 58"
 linkTitle: "58"
-description: >
-  Read Psalm 58 Online | Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men...
+description: "Psalm 58 (KJV): Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men..."
 weight: 58
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 KJV | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | Preserve me, O God: for in thee do I put my trust...
+description: "Psalm 16 (KJV): Preserve me, O God: for in thee do I put my trust..."
 weight: 16
 ---
 

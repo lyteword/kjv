@@ -1,8 +1,7 @@
 ---
-title: "Judges 8 KJV | Read the Bible Online"
+title: "Judges 8"
 linkTitle: "8"
-description: >
-  Read Judges 8 Online | And the men of Ephraim said unto him, Why hast thou served us thus, that thou calledst us not, when thou wentest to fight with the Midianites? And they did chide with him sharply...
+description: "Judges 8 (KJV): And the men of Ephraim said unto him, Why hast thou served us thus, that thou calledst us not, when thou wentest to fight with the Midianites? And they did chide with him sharply..."
 weight: 8
 ---
 

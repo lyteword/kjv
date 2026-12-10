@@ -1,8 +1,7 @@
 ---
-title: "Psalm 19 KJV | Read the Bible Online"
+title: "Psalm 19"
 linkTitle: "19"
-description: >
-  Read Psalm 19 Online | The heavens declare the glory of God; and the firmament sheweth his handywork...
+description: "Psalm 19 (KJV): The heavens declare the glory of God; and the firmament sheweth his handywork..."
 weight: 19
 ---
 

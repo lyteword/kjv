@@ -1,8 +1,7 @@
 ---
-title: "Daniel 8 KJV | Read the Bible Online"
+title: "Daniel 8"
 linkTitle: "8"
-description: >
-  Read Daniel 8 Online | In the third year of the reign of king Belshazzar a vision appeared unto me, *even unto* me Daniel, after that which appeared unto me at the first...
+description: "Daniel 8 (KJV): In the third year of the reign of king Belshazzar a vision appeared unto me, even unto me Daniel, after that which appeared unto me at the first..."
 weight: 8
 ---
 

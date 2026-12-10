@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 16 KJV | Read the Bible Online"
+title: "1 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 1 Chronicles 16 Online | So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God...
+description: "1 Chronicles 16 (KJV): So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God..."
 weight: 16
 ---
 

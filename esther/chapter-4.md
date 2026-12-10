@@ -1,8 +1,7 @@
 ---
-title: "Esther 4 KJV | Read the Bible Online"
+title: "Esther 4"
 linkTitle: "4"
-description: >
-  Read Esther 4 Online | When Mordecai perceived all that was done, Mordecai rent his clothes, and put on sackcloth with ashes, and went out into the midst of the city, and cried with a loud and a bitter cry...
+description: "Esther 4 (KJV): When Mordecai perceived all that was done, Mordecai rent his clothes, and put on sackcloth with ashes, and went out into the midst of the city, and cried with a loud and a bitter cry..."
 weight: 4
 ---
 

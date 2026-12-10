@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 KJV | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | A prayer of Habakkuk the prophet upon Shigionoth...
+description: "Habakkuk 3 (KJV): A prayer of Habakkuk the prophet upon Shigionoth..."
 weight: 3
 ---
 

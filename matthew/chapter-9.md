@@ -1,8 +1,7 @@
 ---
-title: "Matthew 9 KJV | Read the Bible Online"
+title: "Matthew 9"
 linkTitle: "9"
-description: >
-  Read Matthew 9 Online | And he entered into a ship, and passed over, and came into his own city...
+description: "Matthew 9 (KJV): And he entered into a ship, and passed over, and came into his own city..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "John 4 KJV | Read the Bible Online"
+title: "John 4"
 linkTitle: "4"
-description: >
-  Read John 4 Online | When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John...
+description: "John 4 (KJV): When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John..."
 weight: 4
 ---
 

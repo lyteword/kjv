@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 1 KJV | Read the Bible Online"
+title: "Song of Solomon 1"
 linkTitle: "1"
-description: >
-  Read Song Of Solomon 1 Online | The song of songs, which *is* Solomon’s...
+description: "Song of Solomon 1 (KJV): The song of songs, which is Solomon’s..."
 weight: 1
 ---
 

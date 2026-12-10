@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 11 KJV | Read the Bible Online"
+title: "Leviticus 11"
 linkTitle: "11"
-description: >
-  Read Leviticus 11 Online | And the LORD spake unto Moses and to Aaron, saying unto them...
+description: "Leviticus 11 (KJV): And the LORD spake unto Moses and to Aaron, saying unto them..."
 weight: 11
 ---
 

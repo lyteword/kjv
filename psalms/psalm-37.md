@@ -1,8 +1,7 @@
 ---
-title: "Psalm 37 KJV | Read the Bible Online"
+title: "Psalm 37"
 linkTitle: "37"
-description: >
-  Read Psalm 37 Online | Fret not thyself because of evildoers, neither be thou envious against the workers of iniquity...
+description: "Psalm 37 (KJV): Fret not thyself because of evildoers, neither be thou envious against the workers of iniquity..."
 weight: 37
 ---
 

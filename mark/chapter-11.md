@@ -1,8 +1,7 @@
 ---
-title: "Mark 11 KJV | Read the Bible Online"
+title: "Mark 11"
 linkTitle: "11"
-description: >
-  Read Mark 11 Online | And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples...
+description: "Mark 11 (KJV): And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples..."
 weight: 11
 ---
 

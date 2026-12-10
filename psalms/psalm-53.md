@@ -1,8 +1,7 @@
 ---
-title: "Psalm 53 KJV | Read the Bible Online"
+title: "Psalm 53"
 linkTitle: "53"
-description: >
-  Read Psalm 53 Online | The fool hath said in his heart, *There is* no God. Corrupt are they, and have done abominable iniquity: *there is* none that doeth good...
+description: "Psalm 53 (KJV): The fool hath said in his heart, There is no God. Corrupt are they, and have done abominable iniquity: there is none that doeth good..."
 weight: 53
 ---
 

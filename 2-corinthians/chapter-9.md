@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 9 KJV | Read the Bible Online"
+title: "2 Corinthians 9"
 linkTitle: "9"
-description: >
-  Read 2 Corinthians 9 Online | For as touching the ministering to the saints, it is superfluous for me to write to you...
+description: "2 Corinthians 9 (KJV): For as touching the ministering to the saints, it is superfluous for me to write to you..."
 weight: 9
 ---
 

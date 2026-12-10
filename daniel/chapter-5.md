@@ -1,8 +1,7 @@
 ---
-title: "Daniel 5 KJV | Read the Bible Online"
+title: "Daniel 5"
 linkTitle: "5"
-description: >
-  Read Daniel 5 Online | Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand...
+description: "Daniel 5 (KJV): Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand..."
 weight: 5
 ---
 

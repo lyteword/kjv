@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 22 KJV | Read the Bible Online"
+title: "Isaiah 22"
 linkTitle: "22"
-description: >
-  Read Isaiah 22 Online | The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops...
+description: "Isaiah 22 (KJV): The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops..."
 weight: 22
 ---
 

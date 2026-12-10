@@ -1,8 +1,7 @@
 ---
-title: "Job 34 KJV | Read the Bible Online"
+title: "Job 34"
 linkTitle: "34"
-description: >
-  Read Job 34 Online | Furthermore Elihu answered and said...
+description: "Job 34 (KJV): Furthermore Elihu answered and said..."
 weight: 34
 ---
 

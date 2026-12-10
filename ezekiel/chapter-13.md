@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 13 KJV | Read the Bible Online"
+title: "Ezekiel 13"
 linkTitle: "13"
-description: >
-  Read Ezekiel 13 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 13 (KJV): And the word of the LORD came unto me, saying..."
 weight: 13
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Mark 14 KJV | Read the Bible Online"
+title: "Mark 14"
 linkTitle: "14"
-description: >
-  Read Mark 14 Online | After two days was *the feast of* the passover, and of unleavened bread: and the chief priests and the scribes sought how they might take him by craft, and put *him* to death...
+description: "Mark 14 (KJV): After two days was the feast of the passover, and of unleavened bread: and the chief priests and the scribes sought how they might take him by craft, and put him to death..."
 weight: 14
 ---
 

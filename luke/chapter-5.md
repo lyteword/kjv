@@ -1,8 +1,7 @@
 ---
-title: "Luke 5 KJV | Read the Bible Online"
+title: "Luke 5"
 linkTitle: "5"
-description: >
-  Read Luke 5 Online | And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret...
+description: "Luke 5 (KJV): And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret..."
 weight: 5
 ---
 

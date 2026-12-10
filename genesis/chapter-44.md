@@ -1,8 +1,7 @@
 ---
-title: "Genesis 44 KJV | Read the Bible Online"
+title: "Genesis 44"
 linkTitle: "44"
-description: >
-  Read Genesis 44 Online | And he commanded the steward of his house, saying, Fill the men’s sacks *with* food, as much as they can carry, and put every man’s money in his sack’s mouth...
+description: "Genesis 44 (KJV): And he commanded the steward of his house, saying, Fill the men’s sacks with food, as much as they can carry, and put every man’s money in his sack’s mouth..."
 weight: 44
 ---
 

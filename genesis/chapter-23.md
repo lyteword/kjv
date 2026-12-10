@@ -1,8 +1,7 @@
 ---
-title: "Genesis 23 KJV | Read the Bible Online"
+title: "Genesis 23"
 linkTitle: "23"
-description: >
-  Read Genesis 23 Online | And Sarah was an hundred and seven and twenty years old: *these were* the years of the life of Sarah...
+description: "Genesis 23 (KJV): And Sarah was an hundred and seven and twenty years old: these were the years of the life of Sarah..."
 weight: 23
 ---
 

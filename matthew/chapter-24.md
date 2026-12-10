@@ -1,8 +1,7 @@
 ---
-title: "Matthew 24 KJV | Read the Bible Online"
+title: "Matthew 24"
 linkTitle: "24"
-description: >
-  Read Matthew 24 Online | And Jesus went out, and departed from the temple: and his disciples came to *him* for to shew him the buildings of the temple...
+description: "Matthew 24 (KJV): And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple..."
 weight: 24
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 11 KJV | Read the Bible Online"
+title: "1 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 1 Corinthians 11 Online | Be ye followers of me, even as I also *am* of Christ...
+description: "1 Corinthians 11 (KJV): Be ye followers of me, even as I also am of Christ..."
 weight: 11
 ---
 

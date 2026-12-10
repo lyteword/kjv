@@ -1,8 +1,7 @@
 ---
-title: "Genesis 18 KJV | Read the Bible Online"
+title: "Genesis 18"
 linkTitle: "18"
-description: >
-  Read Genesis 18 Online | And the LORD appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day...
+description: "Genesis 18 (KJV): And the LORD appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day..."
 weight: 18
 ---
 

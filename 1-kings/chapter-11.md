@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 11 KJV | Read the Bible Online"
+title: "1 Kings 11"
 linkTitle: "11"
-description: >
-  Read 1 Kings 11 Online | But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, *and* Hittites...
+description: "1 Kings 11 (KJV): But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites..."
 weight: 11
 ---
 

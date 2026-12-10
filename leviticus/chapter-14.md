@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 14 KJV | Read the Bible Online"
+title: "Leviticus 14"
 linkTitle: "14"
-description: >
-  Read Leviticus 14 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 14 (KJV): And the LORD spake unto Moses, saying..."
 weight: 14
 ---
 

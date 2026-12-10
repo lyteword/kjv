@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 KJV | Read the Bible Online"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Read Nehemiah 5 Online | And there was a great cry of the people and of their wives against their brethren the Jews...
+description: "Nehemiah 5 (KJV): And there was a great cry of the people and of their wives against their brethren the Jews..."
 weight: 5
 ---
 

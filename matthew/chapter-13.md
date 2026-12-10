@@ -1,8 +1,7 @@
 ---
-title: "Matthew 13 KJV | Read the Bible Online"
+title: "Matthew 13"
 linkTitle: "13"
-description: >
-  Read Matthew 13 Online | The same day went Jesus out of the house, and sat by the sea side...
+description: "Matthew 13 (KJV): The same day went Jesus out of the house, and sat by the sea side..."
 weight: 13
 ---
 

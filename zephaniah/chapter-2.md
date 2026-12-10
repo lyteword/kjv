@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 2 KJV | Read the Bible Online"
+title: "Zephaniah 2"
 linkTitle: "2"
-description: >
-  Read Zephaniah 2 Online | Gather yourselves together, yea, gather together, O nation not desired...
+description: "Zephaniah 2 (KJV): Gather yourselves together, yea, gather together, O nation not desired..."
 weight: 2
 ---
 

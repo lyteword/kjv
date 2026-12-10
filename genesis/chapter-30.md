@@ -1,8 +1,7 @@
 ---
-title: "Genesis 30 KJV | Read the Bible Online"
+title: "Genesis 30"
 linkTitle: "30"
-description: >
-  Read Genesis 30 Online | And when Rachel saw that she bare Jacob no children, Rachel envied her sister; and said unto Jacob, Give me children, or else I die...
+description: "Genesis 30 (KJV): And when Rachel saw that she bare Jacob no children, Rachel envied her sister; and said unto Jacob, Give me children, or else I die..."
 weight: 30
 ---
 

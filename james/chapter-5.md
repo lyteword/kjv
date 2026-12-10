@@ -1,8 +1,7 @@
 ---
-title: "James 5 KJV | Read the Bible Online"
+title: "James 5"
 linkTitle: "5"
-description: >
-  Read James 5 Online | Go to now, *ye* rich men, weep and howl for your miseries that shall come upon *you*...
+description: "James 5 (KJV): Go to now, ye rich men, weep and howl for your miseries that shall come upon you..."
 weight: 5
 ---
 

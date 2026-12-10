@@ -1,8 +1,7 @@
 ---
-title: "Job 20 KJV | Read the Bible Online"
+title: "Job 20"
 linkTitle: "20"
-description: >
-  Read Job 20 Online | Then answered Zophar the Naamathite, and said...
+description: "Job 20 (KJV): Then answered Zophar the Naamathite, and said..."
 weight: 20
 ---
 

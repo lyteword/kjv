@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 15 KJV | Read the Bible Online"
+title: "1 Samuel 15"
 linkTitle: "15"
-description: >
-  Read 1 Samuel 15 Online | Samuel also said unto Saul, The LORD sent me to anoint thee *to be* king over his people, over Israel: now therefore hearken thou unto the voice of the words of the LORD...
+description: "1 Samuel 15 (KJV): Samuel also said unto Saul, The LORD sent me to anoint thee to be king over his people, over Israel: now therefore hearken thou unto the voice of the words of the LORD..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Romans 3 KJV | Read the Bible Online"
+title: "Romans 3"
 linkTitle: "3"
-description: >
-  Read Romans 3 Online | What advantage then hath the Jew? or what profit *is there* of circumcision...
+description: "Romans 3 (KJV): What advantage then hath the Jew? or what profit is there of circumcision..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 24 KJV | Read the Bible Online"
+title: "Psalm 24"
 linkTitle: "24"
-description: >
-  Read Psalm 24 Online | The earth *is* the LORD’s, and the fulness thereof; the world, and they that dwell therein...
+description: "Psalm 24 (KJV): The earth is the LORD’s, and the fulness thereof; the world, and they that dwell therein..."
 weight: 24
 ---
 

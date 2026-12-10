@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 2 KJV | Read the Bible Online"
+title: "2 Corinthians 2"
 linkTitle: "2"
-description: >
-  Read 2 Corinthians 2 Online | But I determined this with myself, that I would not come again to you in heaviness...
+description: "2 Corinthians 2 (KJV): But I determined this with myself, that I would not come again to you in heaviness..."
 weight: 2
 ---
 

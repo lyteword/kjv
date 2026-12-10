@@ -1,12 +1,9 @@
 ---
-title: "Preface to the King James Version | Read Online"
-description: >
-  Read the original essay prefixed to the King James Version
+title: "Preface to the King James Version"
 linkTitle: "Preface"
-sidebar:
-  exclude: true
-cascade:
-  toc: true
+description: "The original 1611 translators' preface and epistle dedicatory to the King James Version."
+weight: 1
+toc: true
 ---
 
 # Preface

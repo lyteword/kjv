@@ -1,8 +1,7 @@
 ---
-title: "Numbers 6 KJV | Read the Bible Online"
+title: "Numbers 6"
 linkTitle: "6"
-description: >
-  Read Numbers 6 Online | And the LORD spake unto Moses, saying...
+description: "Numbers 6 (KJV): And the LORD spake unto Moses, saying..."
 weight: 6
 ---
 

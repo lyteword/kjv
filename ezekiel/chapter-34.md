@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 34 KJV | Read the Bible Online"
+title: "Ezekiel 34"
 linkTitle: "34"
-description: >
-  Read Ezekiel 34 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 34 (KJV): And the word of the LORD came unto me, saying..."
 weight: 34
 ---
 

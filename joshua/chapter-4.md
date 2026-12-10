@@ -1,8 +1,7 @@
 ---
-title: "Joshua 4 KJV | Read the Bible Online"
+title: "Joshua 4"
 linkTitle: "4"
-description: >
-  Read Joshua 4 Online | And it came to pass, when all the people were clean passed over Jordan, that the LORD spake unto Joshua, saying...
+description: "Joshua 4 (KJV): And it came to pass, when all the people were clean passed over Jordan, that the LORD spake unto Joshua, saying..."
 weight: 4
 ---
 

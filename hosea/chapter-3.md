@@ -1,8 +1,7 @@
 ---
-title: "Hosea 3 KJV | Read the Bible Online"
+title: "Hosea 3"
 linkTitle: "3"
-description: >
-  Read Hosea 3 Online | Then said the LORD unto me, Go yet, love a woman beloved of *her* friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine...
+description: "Hosea 3 (KJV): Then said the LORD unto me, Go yet, love a woman beloved of her friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine..."
 weight: 3
 ---
 

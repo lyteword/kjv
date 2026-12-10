@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 13 KJV | Read the Bible Online"
+title: "Hebrews 13"
 linkTitle: "13"
-description: >
-  Read Hebrews 13 Online | Let brotherly love continue...
+description: "Hebrews 13 (KJV): Let brotherly love continue..."
 weight: 13
 ---
 

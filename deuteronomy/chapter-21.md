@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 21 KJV | Read the Bible Online"
+title: "Deuteronomy 21"
 linkTitle: "21"
-description: >
-  Read Deuteronomy 21 Online | If *one* be found slain in the land which the LORD thy God giveth thee to possess it, lying in the field, *and* it be not known who hath slain him...
+description: "Deuteronomy 21 (KJV): If one be found slain in the land which the LORD thy God giveth thee to possess it, lying in the field, and it be not known who hath slain him..."
 weight: 21
 ---
 

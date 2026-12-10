@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 32 KJV | Read the Bible Online"
+title: "Ezekiel 32"
 linkTitle: "32"
-description: >
-  Read Ezekiel 32 Online | And it came to pass in the twelfth year, in the twelfth month, in the first *day* of the month, *that* the word of the LORD came unto me, saying...
+description: "Ezekiel 32 (KJV): And it came to pass in the twelfth year, in the twelfth month, in the first day of the month, that the word of the LORD came unto me, saying..."
 weight: 32
 ---
 

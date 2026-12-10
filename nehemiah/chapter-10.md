@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 10 KJV | Read the Bible Online"
+title: "Nehemiah 10"
 linkTitle: "10"
-description: >
-  Read Nehemiah 10 Online | Now those that sealed *were*, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah...
+description: "Nehemiah 10 (KJV): Now those that sealed were, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah..."
 weight: 10
 ---
 

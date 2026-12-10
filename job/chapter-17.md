@@ -1,8 +1,7 @@
 ---
-title: "Job 17 KJV | Read the Bible Online"
+title: "Job 17"
 linkTitle: "17"
-description: >
-  Read Job 17 Online | My breath is corrupt, my days are extinct, the graves *are ready* for me...
+description: "Job 17 (KJV): My breath is corrupt, my days are extinct, the graves are ready for me..."
 weight: 17
 ---
 

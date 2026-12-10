@@ -1,8 +1,7 @@
 ---
-title: "Exodus 34 KJV | Read the Bible Online"
+title: "Exodus 34"
 linkTitle: "34"
-description: >
-  Read Exodus 34 Online | And the LORD said unto Moses, Hew thee two tables of stone like unto the first: and I will write upon *these* tables the words that were in the first tables, which thou brakest...
+description: "Exodus 34 (KJV): And the LORD said unto Moses, Hew thee two tables of stone like unto the first: and I will write upon these tables the words that were in the first tables, which thou brakest..."
 weight: 34
 ---
 

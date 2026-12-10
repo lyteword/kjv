@@ -1,8 +1,7 @@
 ---
-title: "Revelation 14 KJV | Read the Bible Online"
+title: "Revelation 14"
 linkTitle: "14"
-description: >
-  Read Revelation 14 Online | And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty *and* four thousand, having his Father’s name written in their foreheads...
+description: "Revelation 14 (KJV): And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father’s name written in their foreheads..."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 8 KJV | Read the Bible Online"
+title: "Hebrews 8"
 linkTitle: "8"
-description: >
-  Read Hebrews 8 Online | Now of the things which we have spoken *this is* the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens...
+description: "Hebrews 8 (KJV): Now of the things which we have spoken this is the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens..."
 weight: 8
 ---
 

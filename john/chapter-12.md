@@ -1,8 +1,7 @@
 ---
-title: "John 12 KJV | Read the Bible Online"
+title: "John 12"
 linkTitle: "12"
-description: >
-  Read John 12 Online | Then Jesus six days before the passover came to Bethany, where Lazarus was which had been dead, whom he raised from the dead...
+description: "John 12 (KJV): Then Jesus six days before the passover came to Bethany, where Lazarus was which had been dead, whom he raised from the dead..."
 weight: 12
 ---
 

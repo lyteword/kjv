@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 43 KJV | Read the Bible Online"
+title: "Ezekiel 43"
 linkTitle: "43"
-description: >
-  Read Ezekiel 43 Online | Afterward he brought me to the gate, *even* the gate that looketh toward the east...
+description: "Ezekiel 43 (KJV): Afterward he brought me to the gate, even the gate that looketh toward the east..."
 weight: 43
 ---
 

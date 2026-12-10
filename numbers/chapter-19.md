@@ -1,8 +1,7 @@
 ---
-title: "Numbers 19 KJV | Read the Bible Online"
+title: "Numbers 19"
 linkTitle: "19"
-description: >
-  Read Numbers 19 Online | And the LORD spake unto Moses and unto Aaron, saying...
+description: "Numbers 19 (KJV): And the LORD spake unto Moses and unto Aaron, saying..."
 weight: 19
 ---
 

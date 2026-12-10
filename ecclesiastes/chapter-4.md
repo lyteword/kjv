@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 4 KJV | Read the Bible Online"
+title: "Ecclesiastes 4"
 linkTitle: "4"
-description: >
-  Read Ecclesiastes 4 Online | So I returned, and considered all the oppressions that are done under the sun: and behold the tears of *such as were* oppressed, and they had no comforter; and on the side of their oppressors *there was* power; but they had no comforter...
+description: "Ecclesiastes 4 (KJV): So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter..."
 weight: 4
 ---
 

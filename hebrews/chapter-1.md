@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 KJV | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets...
+description: "Hebrews 1 (KJV): God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Philippians 2 KJV | Read the Bible Online"
+title: "Philippians 2"
 linkTitle: "2"
-description: >
-  Read Philippians 2 Online | If *there be* therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies...
+description: "Philippians 2 (KJV): If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies..."
 weight: 2
 ---
 

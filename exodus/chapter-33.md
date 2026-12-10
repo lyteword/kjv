@@ -1,8 +1,7 @@
 ---
-title: "Exodus 33 KJV | Read the Bible Online"
+title: "Exodus 33"
 linkTitle: "33"
-description: >
-  Read Exodus 33 Online | And the LORD said unto Moses, Depart, *and* go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it...
+description: "Exodus 33 (KJV): And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it..."
 weight: 33
 ---
 

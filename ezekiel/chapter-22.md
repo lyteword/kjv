@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 22 KJV | Read the Bible Online"
+title: "Ezekiel 22"
 linkTitle: "22"
-description: >
-  Read Ezekiel 22 Online | Moreover the word of the LORD came unto me, saying...
+description: "Ezekiel 22 (KJV): Moreover the word of the LORD came unto me, saying..."
 weight: 22
 ---
 

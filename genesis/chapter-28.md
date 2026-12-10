@@ -1,8 +1,7 @@
 ---
-title: "Genesis 28 KJV | Read the Bible Online"
+title: "Genesis 28"
 linkTitle: "28"
-description: >
-  Read Genesis 28 Online | And Isaac called Jacob, and blessed him, and charged him, and said unto him, Thou shalt not take a wife of the daughters of Canaan...
+description: "Genesis 28 (KJV): And Isaac called Jacob, and blessed him, and charged him, and said unto him, Thou shalt not take a wife of the daughters of Canaan..."
 weight: 28
 ---
 

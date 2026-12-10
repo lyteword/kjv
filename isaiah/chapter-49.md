@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 49 KJV | Read the Bible Online"
+title: "Isaiah 49"
 linkTitle: "49"
-description: >
-  Read Isaiah 49 Online | Listen, O isles, unto me; and hearken, ye people, from far; The LORD hath called me from the womb; from the bowels of my mother hath he made mention of my name...
+description: "Isaiah 49 (KJV): Listen, O isles, unto me; and hearken, ye people, from far; The LORD hath called me from the womb; from the bowels of my mother hath he made mention of my name..."
 weight: 49
 ---
 

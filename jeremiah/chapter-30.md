@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 30 KJV | Read the Bible Online"
+title: "Jeremiah 30"
 linkTitle: "30"
-description: >
-  Read Jeremiah 30 Online | The word that came to Jeremiah from the LORD, saying...
+description: "Jeremiah 30 (KJV): The word that came to Jeremiah from the LORD, saying..."
 weight: 30
 ---
 

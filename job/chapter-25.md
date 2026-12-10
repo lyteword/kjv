@@ -1,8 +1,7 @@
 ---
-title: "Job 25 KJV | Read the Bible Online"
+title: "Job 25"
 linkTitle: "25"
-description: >
-  Read Job 25 Online | Then answered Bildad the Shuhite, and said...
+description: "Job 25 (KJV): Then answered Bildad the Shuhite, and said..."
 weight: 25
 ---
 

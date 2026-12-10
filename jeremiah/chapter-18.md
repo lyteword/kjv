@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 18 KJV | Read the Bible Online"
+title: "Jeremiah 18"
 linkTitle: "18"
-description: >
-  Read Jeremiah 18 Online | The word which came to Jeremiah from the LORD, saying...
+description: "Jeremiah 18 (KJV): The word which came to Jeremiah from the LORD, saying..."
 weight: 18
 ---
 

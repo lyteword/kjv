@@ -1,8 +1,7 @@
 ---
-title: "Galatians 4 KJV | Read the Bible Online"
+title: "Galatians 4"
 linkTitle: "4"
-description: >
-  Read Galatians 4 Online | Now I say, *That* the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all...
+description: "Galatians 4 (KJV): Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all..."
 weight: 4
 ---
 

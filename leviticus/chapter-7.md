@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 7 KJV | Read the Bible Online"
+title: "Leviticus 7"
 linkTitle: "7"
-description: >
-  Read Leviticus 7 Online | Likewise this *is* the law of the trespass offering: it *is* most holy...
+description: "Leviticus 7 (KJV): Likewise this is the law of the trespass offering: it is most holy..."
 weight: 7
 ---
 

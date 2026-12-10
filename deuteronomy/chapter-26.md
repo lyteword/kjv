@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 26 KJV | Read the Bible Online"
+title: "Deuteronomy 26"
 linkTitle: "26"
-description: >
-  Read Deuteronomy 26 Online | And it shall be, when thou *art* come in unto the land which the LORD thy God giveth thee *for* an inheritance, and possessest it, and dwellest therein...
+description: "Deuteronomy 26 (KJV): And it shall be, when thou art come in unto the land which the LORD thy God giveth thee for an inheritance, and possessest it, and dwellest therein..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 8 KJV | Read the Bible Online"
+title: "Exodus 8"
 linkTitle: "8"
-description: >
-  Read Exodus 8 Online | And the LORD spake unto Moses, Go unto Pharaoh, and say unto him, Thus saith the LORD, Let my people go, that they may serve me...
+description: "Exodus 8 (KJV): And the LORD spake unto Moses, Go unto Pharaoh, and say unto him, Thus saith the LORD, Let my people go, that they may serve me..."
 weight: 8
 ---
 

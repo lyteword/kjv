@@ -1,8 +1,7 @@
 ---
-title: "Romans 10 KJV | Read the Bible Online"
+title: "Romans 10"
 linkTitle: "10"
-description: >
-  Read Romans 10 Online | Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved...
+description: "Romans 10 (KJV): Brethren, my heart’s desire and prayer to God for Israel is, that they might be saved..."
 weight: 10
 ---
 

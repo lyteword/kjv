@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 10 KJV | Read the Bible Online"
+title: "Isaiah 10"
 linkTitle: "10"
-description: >
-  Read Isaiah 10 Online | Woe unto them that decree unrighteous decrees, and that write grievousness *which* they have prescribed...
+description: "Isaiah 10 (KJV): Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed..."
 weight: 10
 ---
 

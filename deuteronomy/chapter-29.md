@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 29 KJV | Read the Bible Online"
+title: "Deuteronomy 29"
 linkTitle: "29"
-description: >
-  Read Deuteronomy 29 Online | These *are* the words of the covenant, which the LORD commanded Moses to make with the children of Israel in the land of Moab, beside the covenant which he made with them in Horeb...
+description: "Deuteronomy 29 (KJV): These are the words of the covenant, which the LORD commanded Moses to make with the children of Israel in the land of Moab, beside the covenant which he made with them in Horeb..."
 weight: 29
 ---
 

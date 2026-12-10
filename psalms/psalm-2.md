@@ -1,8 +1,7 @@
 ---
-title: "Psalm 2 KJV | Read the Bible Online"
+title: "Psalm 2"
 linkTitle: "2"
-description: >
-  Read Psalm 2 Online | Why do the heathen rage, and the people imagine a vain thing...
+description: "Psalm 2 (KJV): Why do the heathen rage, and the people imagine a vain thing..."
 weight: 2
 ---
 

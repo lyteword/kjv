@@ -1,8 +1,7 @@
 ---
-title: "Micah 2 KJV | Read the Bible Online"
+title: "Micah 2"
 linkTitle: "2"
-description: >
-  Read Micah 2 Online | Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand...
+description: "Micah 2 (KJV): Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand..."
 weight: 2
 ---
 

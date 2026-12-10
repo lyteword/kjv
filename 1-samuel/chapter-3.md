@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 3 KJV | Read the Bible Online"
+title: "1 Samuel 3"
 linkTitle: "3"
-description: >
-  Read 1 Samuel 3 Online | And the child Samuel ministered unto the LORD before Eli. And the word of the LORD was precious in those days; *there was* no open vision...
+description: "1 Samuel 3 (KJV): And the child Samuel ministered unto the LORD before Eli. And the word of the LORD was precious in those days; there was no open vision..."
 weight: 3
 ---
 

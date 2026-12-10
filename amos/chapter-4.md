@@ -1,8 +1,7 @@
 ---
-title: "Amos 4 KJV | Read the Bible Online"
+title: "Amos 4"
 linkTitle: "4"
-description: >
-  Read Amos 4 Online | Hear this word, ye kine of Bashan, that *are* in the mountain of Samaria, which oppress the poor, which crush the needy, which say to their masters, Bring, and let us drink...
+description: "Amos 4 (KJV): Hear this word, ye kine of Bashan, that are in the mountain of Samaria, which oppress the poor, which crush the needy, which say to their masters, Bring, and let us drink..."
 weight: 4
 ---
 

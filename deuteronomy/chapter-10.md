@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 10 KJV | Read the Bible Online"
+title: "Deuteronomy 10"
 linkTitle: "10"
-description: >
-  Read Deuteronomy 10 Online | At that time the LORD said unto me, Hew thee two tables of stone like unto the first, and come up unto me into the mount, and make thee an ark of wood...
+description: "Deuteronomy 10 (KJV): At that time the LORD said unto me, Hew thee two tables of stone like unto the first, and come up unto me into the mount, and make thee an ark of wood..."
 weight: 10
 ---
 
