@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 KJV | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | O clap your hands, all ye people; shout unto God with the voice of triumph...
+description: "Psalm 47 (KJV): O clap your hands, all ye people; shout unto God with the voice of triumph..."
 weight: 47
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 KJV | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | O praise the LORD, all ye nations: praise him, all ye people...
+description: "Psalm 117 (KJV): O praise the LORD, all ye nations: praise him, all ye people..."
 weight: 117
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 109 KJV | Read the Bible Online"
+title: "Psalm 109"
 linkTitle: "109"
-description: >
-  Read Psalm 109 Online | Hold not thy peace, O God of my praise...
+description: "Psalm 109 (KJV): Hold not thy peace, O God of my praise..."
 weight: 109
 ---
 

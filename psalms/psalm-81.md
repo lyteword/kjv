@@ -1,8 +1,7 @@
 ---
-title: "Psalm 81 KJV | Read the Bible Online"
+title: "Psalm 81"
 linkTitle: "81"
-description: >
-  Read Psalm 81 Online | Sing aloud unto God our strength: make a joyful noise unto the God of Jacob...
+description: "Psalm 81 (KJV): Sing aloud unto God our strength: make a joyful noise unto the God of Jacob..."
 weight: 81
 ---
 

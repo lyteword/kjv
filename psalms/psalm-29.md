@@ -1,8 +1,7 @@
 ---
-title: "Psalm 29 KJV | Read the Bible Online"
+title: "Psalm 29"
 linkTitle: "29"
-description: >
-  Read Psalm 29 Online | Give unto the LORD, O ye mighty, give unto the LORD glory and strength...
+description: "Psalm 29 (KJV): Give unto the LORD, O ye mighty, give unto the LORD glory and strength..."
 weight: 29
 ---
 

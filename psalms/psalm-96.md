@@ -1,8 +1,7 @@
 ---
-title: "Psalm 96 KJV | Read the Bible Online"
+title: "Psalm 96"
 linkTitle: "96"
-description: >
-  Read Psalm 96 Online | O sing unto the LORD a new song: sing unto the LORD, all the earth...
+description: "Psalm 96 (KJV): O sing unto the LORD a new song: sing unto the LORD, all the earth..."
 weight: 96
 ---
 

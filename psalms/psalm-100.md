@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 KJV | Read the Bible Online"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Read Psalm 100 Online | Make a joyful noise unto the LORD, all ye lands...
+description: "Psalm 100 (KJV): Make a joyful noise unto the LORD, all ye lands..."
 weight: 100
 ---
 

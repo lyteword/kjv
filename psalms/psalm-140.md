@@ -1,8 +1,7 @@
 ---
-title: "Psalm 140 KJV | Read the Bible Online"
+title: "Psalm 140"
 linkTitle: "140"
-description: >
-  Read Psalm 140 Online | Deliver me, O LORD, from the evil man: preserve me from the violent man...
+description: "Psalm 140 (KJV): Deliver me, O LORD, from the evil man: preserve me from the violent man..."
 weight: 140
 ---
 

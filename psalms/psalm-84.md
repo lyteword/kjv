@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 KJV | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | How amiable *are* thy tabernacles, O LORD of hosts...
+description: "Psalm 84 (KJV): How amiable are thy tabernacles, O LORD of hosts..."
 weight: 84
 ---
 

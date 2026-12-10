@@ -1,8 +1,7 @@
 ---
-title: "Psalm 77 KJV | Read the Bible Online"
+title: "Psalm 77"
 linkTitle: "77"
-description: >
-  Read Psalm 77 Online | I cried unto God with my voice, *even* unto God with my voice; and he gave ear unto me...
+description: "Psalm 77 (KJV): I cried unto God with my voice, even unto God with my voice; and he gave ear unto me..."
 weight: 77
 ---
 

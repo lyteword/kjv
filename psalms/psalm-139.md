@@ -1,8 +1,7 @@
 ---
-title: "Psalm 139 KJV | Read the Bible Online"
+title: "Psalm 139"
 linkTitle: "139"
-description: >
-  Read Psalm 139 Online | O LORD, thou hast searched me, and known *me*...
+description: "Psalm 139 (KJV): O LORD, thou hast searched me, and known me..."
 weight: 139
 ---
 

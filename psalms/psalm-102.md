@@ -1,8 +1,7 @@
 ---
-title: "Psalm 102 KJV | Read the Bible Online"
+title: "Psalm 102"
 linkTitle: "102"
-description: >
-  Read Psalm 102 Online | Hear my prayer, O LORD, and let my cry come unto thee...
+description: "Psalm 102 (KJV): Hear my prayer, O LORD, and let my cry come unto thee..."
 weight: 102
 ---
 

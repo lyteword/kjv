@@ -1,8 +1,7 @@
 ---
-title: "Psalm 74 KJV | Read the Bible Online"
+title: "Psalm 74"
 linkTitle: "74"
-description: >
-  Read Psalm 74 Online | O God, why hast thou cast *us* off for ever? *why* doth thine anger smoke against the sheep of thy pasture...
+description: "Psalm 74 (KJV): O God, why hast thou cast us off for ever? why doth thine anger smoke against the sheep of thy pasture..."
 weight: 74
 ---
 

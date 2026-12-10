@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 KJV | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | O God, my heart is fixed; I will sing and give praise, even with my glory...
+description: "Psalm 108 (KJV): O God, my heart is fixed; I will sing and give praise, even with my glory..."
 weight: 108
 ---
 

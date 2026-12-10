@@ -1,8 +1,7 @@
 ---
-title: "Psalm 124 KJV | Read the Bible Online"
+title: "Psalm 124"
 linkTitle: "124"
-description: >
-  Read Psalm 124 Online | If *it had not been* the LORD who was on our side, now may Israel say...
+description: "Psalm 124 (KJV): If it had not been the LORD who was on our side, now may Israel say..."
 weight: 124
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 50 KJV | Read the Bible Online"
+title: "Psalm 50"
 linkTitle: "50"
-description: >
-  Read Psalm 50 Online | The mighty God, *even* the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof...
+description: "Psalm 50 (KJV): The mighty God, even the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof..."
 weight: 50
 ---
 

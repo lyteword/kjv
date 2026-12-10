@@ -1,8 +1,7 @@
 ---
-title: "Psalm 46 KJV | Read the Bible Online"
+title: "Psalm 46"
 linkTitle: "46"
-description: >
-  Read Psalm 46 Online | God *is* our refuge and strength, a very present help in trouble...
+description: "Psalm 46 (KJV): God is our refuge and strength, a very present help in trouble..."
 weight: 46
 ---
 

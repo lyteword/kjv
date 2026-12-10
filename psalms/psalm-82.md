@@ -1,8 +1,7 @@
 ---
-title: "Psalm 82 KJV | Read the Bible Online"
+title: "Psalm 82"
 linkTitle: "82"
-description: >
-  Read Psalm 82 Online | God standeth in the congregation of the mighty; he judgeth among the gods...
+description: "Psalm 82 (KJV): God standeth in the congregation of the mighty; he judgeth among the gods..."
 weight: 82
 ---
 

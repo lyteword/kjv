@@ -1,8 +1,7 @@
 ---
-title: "Psalm 21 KJV | Read the Bible Online"
+title: "Psalm 21"
 linkTitle: "21"
-description: >
-  Read Psalm 21 Online | The king shall joy in thy strength, O LORD; and in thy salvation how greatly shall he rejoice...
+description: "Psalm 21 (KJV): The king shall joy in thy strength, O LORD; and in thy salvation how greatly shall he rejoice..."
 weight: 21
 ---
 

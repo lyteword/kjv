@@ -1,8 +1,7 @@
 ---
-title: "Psalm 76 KJV | Read the Bible Online"
+title: "Psalm 76"
 linkTitle: "76"
-description: >
-  Read Psalm 76 Online | In Judah *is* God known: his name *is* great in Israel...
+description: "Psalm 76 (KJV): In Judah is God known: his name is great in Israel..."
 weight: 76
 ---
 

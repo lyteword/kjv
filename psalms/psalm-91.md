@@ -1,8 +1,7 @@
 ---
-title: "Psalm 91 KJV | Read the Bible Online"
+title: "Psalm 91"
 linkTitle: "91"
-description: >
-  Read Psalm 91 Online | He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty...
+description: "Psalm 91 (KJV): He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty..."
 weight: 91
 ---
 

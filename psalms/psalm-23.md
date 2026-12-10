@@ -1,8 +1,7 @@
 ---
-title: "Psalm 23 KJV | Read the Bible Online"
+title: "Psalm 23"
 linkTitle: "23"
-description: >
-  Read Psalm 23 Online | The LORD *is* my shepherd; I shall not want...
+description: "Psalm 23 (KJV): The LORD is my shepherd; I shall not want..."
 weight: 23
 ---
 

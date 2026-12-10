@@ -1,8 +1,7 @@
 ---
-title: "Psalm 73 KJV | Read the Bible Online"
+title: "Psalm 73"
 linkTitle: "73"
-description: >
-  Read Psalm 73 Online | Truly God *is* good to Israel, *even* to such as are of a clean heart...
+description: "Psalm 73 (KJV): Truly God is good to Israel, even to such as are of a clean heart..."
 weight: 73
 ---
 

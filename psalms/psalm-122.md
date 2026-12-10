@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 KJV | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | I was glad when they said unto me, Let us go into the house of the LORD...
+description: "Psalm 122 (KJV): I was glad when they said unto me, Let us go into the house of the LORD..."
 weight: 122
 ---
 

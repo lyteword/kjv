@@ -1,8 +1,7 @@
 ---
-title: "Psalm 8 KJV | Read the Bible Online"
+title: "Psalm 8"
 linkTitle: "8"
-description: >
-  Read Psalm 8 Online | O LORD our Lord, how excellent *is* thy name in all the earth! who hast set thy glory above the heavens...
+description: "Psalm 8 (KJV): O LORD our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens..."
 weight: 8
 ---
 

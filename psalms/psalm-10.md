@@ -1,8 +1,7 @@
 ---
-title: "Psalm 10 KJV | Read the Bible Online"
+title: "Psalm 10"
 linkTitle: "10"
-description: >
-  Read Psalm 10 Online | Why standest thou afar off, O LORD? *why* hidest thou *thyself* in times of trouble...
+description: "Psalm 10 (KJV): Why standest thou afar off, O LORD? why hidest thou thyself in times of trouble..."
 weight: 10
 ---
 

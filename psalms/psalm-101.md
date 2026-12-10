@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 KJV | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | I will sing of mercy and judgment: unto thee, O LORD, will I sing...
+description: "Psalm 101 (KJV): I will sing of mercy and judgment: unto thee, O LORD, will I sing..."
 weight: 101
 ---
 

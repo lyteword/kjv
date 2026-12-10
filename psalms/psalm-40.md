@@ -1,8 +1,7 @@
 ---
-title: "Psalm 40 KJV | Read the Bible Online"
+title: "Psalm 40"
 linkTitle: "40"
-description: >
-  Read Psalm 40 Online | I waited patiently for the LORD; and he inclined unto me, and heard my cry...
+description: "Psalm 40 (KJV): I waited patiently for the LORD; and he inclined unto me, and heard my cry..."
 weight: 40
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 39 KJV | Read the Bible Online"
+title: "Psalm 39"
 linkTitle: "39"
-description: >
-  Read Psalm 39 Online | I said, I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me...
+description: "Psalm 39 (KJV): I said, I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me..."
 weight: 39
 ---
 

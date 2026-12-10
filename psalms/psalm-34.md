@@ -1,8 +1,7 @@
 ---
-title: "Psalm 34 KJV | Read the Bible Online"
+title: "Psalm 34"
 linkTitle: "34"
-description: >
-  Read Psalm 34 Online | I will bless the LORD at all times: his praise *shall* continually *be* in my mouth...
+description: "Psalm 34 (KJV): I will bless the LORD at all times: his praise shall continually be in my mouth..."
 weight: 34
 ---
 

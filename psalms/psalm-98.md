@@ -1,8 +1,7 @@
 ---
-title: "Psalm 98 KJV | Read the Bible Online"
+title: "Psalm 98"
 linkTitle: "98"
-description: >
-  Read Psalm 98 Online | O sing unto the LORD a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory...
+description: "Psalm 98 (KJV): O sing unto the LORD a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory..."
 weight: 98
 ---
 

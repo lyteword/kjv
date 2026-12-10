@@ -1,8 +1,7 @@
 ---
-title: "Psalm 70 KJV | Read the Bible Online"
+title: "Psalm 70"
 linkTitle: "70"
-description: >
-  Read Psalm 70 Online | *Make haste*, O God, to deliver me; make haste to help me, O LORD...
+description: "Psalm 70 (KJV): Make haste, O God, to deliver me; make haste to help me, O LORD..."
 weight: 70
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 105 KJV | Read the Bible Online"
+title: "Psalm 105"
 linkTitle: "105"
-description: >
-  Read Psalm 105 Online | O give thanks unto the LORD; call upon his name: make known his deeds among the people...
+description: "Psalm 105 (KJV): O give thanks unto the LORD; call upon his name: make known his deeds among the people..."
 weight: 105
 ---
 

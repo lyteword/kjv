@@ -1,8 +1,7 @@
 ---
-title: "Psalm 148 KJV | Read the Bible Online"
+title: "Psalm 148"
 linkTitle: "148"
-description: >
-  Read Psalm 148 Online | Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights...
+description: "Psalm 148 (KJV): Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights..."
 weight: 148
 ---
 

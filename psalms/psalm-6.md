@@ -1,8 +1,7 @@
 ---
-title: "Psalm 6 KJV | Read the Bible Online"
+title: "Psalm 6"
 linkTitle: "6"
-description: >
-  Read Psalm 6 Online | O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure...
+description: "Psalm 6 (KJV): O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure..."
 weight: 6
 ---
 

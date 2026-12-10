@@ -1,8 +1,7 @@
 ---
-title: "Psalm 7 KJV | Read the Bible Online"
+title: "Psalm 7"
 linkTitle: "7"
-description: >
-  Read Psalm 7 Online | O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me...
+description: "Psalm 7 (KJV): O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me..."
 weight: 7
 ---
 

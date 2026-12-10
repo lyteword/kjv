@@ -1,8 +1,7 @@
 ---
-title: "Psalm 143 KJV | Read the Bible Online"
+title: "Psalm 143"
 linkTitle: "143"
-description: >
-  Read Psalm 143 Online | Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, *and* in thy righteousness...
+description: "Psalm 143 (KJV): Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness..."
 weight: 143
 ---
 

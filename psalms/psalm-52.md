@@ -1,8 +1,7 @@
 ---
-title: "Psalm 52 KJV | Read the Bible Online"
+title: "Psalm 52"
 linkTitle: "52"
-description: >
-  Read Psalm 52 Online | Why boastest thou thyself in mischief, O mighty man? the goodness of God *endureth* continually...
+description: "Psalm 52 (KJV): Why boastest thou thyself in mischief, O mighty man? the goodness of God endureth continually..."
 weight: 52
 ---
 

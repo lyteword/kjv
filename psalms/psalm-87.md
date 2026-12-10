@@ -1,8 +1,7 @@
 ---
-title: "Psalm 87 KJV | Read the Bible Online"
+title: "Psalm 87"
 linkTitle: "87"
-description: >
-  Read Psalm 87 Online | His foundation *is* in the holy mountains...
+description: "Psalm 87 (KJV): His foundation is in the holy mountains..."
 weight: 87
 ---
 

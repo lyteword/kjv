@@ -1,8 +1,7 @@
 ---
-title: "Psalm 138 KJV | Read the Bible Online"
+title: "Psalm 138"
 linkTitle: "138"
-description: >
-  Read Psalm 138 Online | I will praise thee with my whole heart: before the gods will I sing praise unto thee...
+description: "Psalm 138 (KJV): I will praise thee with my whole heart: before the gods will I sing praise unto thee..."
 weight: 138
 ---
 

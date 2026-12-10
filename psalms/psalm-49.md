@@ -1,8 +1,7 @@
 ---
-title: "Psalm 49 KJV | Read the Bible Online"
+title: "Psalm 49"
 linkTitle: "49"
-description: >
-  Read Psalm 49 Online | Hear this, all *ye* people; give ear, all *ye* inhabitants of the world...
+description: "Psalm 49 (KJV): Hear this, all ye people; give ear, all ye inhabitants of the world..."
 weight: 49
 ---
 

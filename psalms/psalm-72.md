@@ -1,8 +1,7 @@
 ---
-title: "Psalm 72 KJV | Read the Bible Online"
+title: "Psalm 72"
 linkTitle: "72"
-description: >
-  Read Psalm 72 Online | Give the king thy judgments, O God, and thy righteousness unto the king’s son...
+description: "Psalm 72 (KJV): Give the king thy judgments, O God, and thy righteousness unto the king’s son..."
 weight: 72
 ---
 

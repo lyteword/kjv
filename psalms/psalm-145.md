@@ -1,8 +1,7 @@
 ---
-title: "Psalm 145 KJV | Read the Bible Online"
+title: "Psalm 145"
 linkTitle: "145"
-description: >
-  Read Psalm 145 Online | I will extol thee, my God, O king; and I will bless thy name for ever and ever...
+description: "Psalm 145 (KJV): I will extol thee, my God, O king; and I will bless thy name for ever and ever..."
 weight: 145
 ---
 

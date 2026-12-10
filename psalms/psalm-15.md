@@ -1,8 +1,7 @@
 ---
-title: "Psalm 15 KJV | Read the Bible Online"
+title: "Psalm 15"
 linkTitle: "15"
-description: >
-  Read Psalm 15 Online | LORD, who shall abide in thy tabernacle? who shall dwell in thy holy hill...
+description: "Psalm 15 (KJV): LORD, who shall abide in thy tabernacle? who shall dwell in thy holy hill..."
 weight: 15
 ---
 
