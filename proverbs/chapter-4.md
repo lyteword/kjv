@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 4 KJV | Read the Bible Online"
+title: "Proverbs 4"
 linkTitle: "4"
-description: >
-  Read Proverbs 4 Online | Hear, ye children, the instruction of a father, and attend to know understanding...
+description: "Proverbs 4 (KJV): Hear, ye children, the instruction of a father, and attend to know understanding..."
 weight: 4
 ---
 

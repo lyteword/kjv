@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 16 KJV | Read the Bible Online"
+title: "Proverbs 16"
 linkTitle: "16"
-description: >
-  Read Proverbs 16 Online | The preparations of the heart in man, and the answer of the tongue, *is* from the LORD...
+description: "Proverbs 16 (KJV): The preparations of the heart in man, and the answer of the tongue, is from the LORD..."
 weight: 16
 ---
 

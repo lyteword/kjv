@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 26 KJV | Read the Bible Online"
+title: "Proverbs 26"
 linkTitle: "26"
-description: >
-  Read Proverbs 26 Online | As snow in summer, and as rain in harvest, so honour is not seemly for a fool...
+description: "Proverbs 26 (KJV): As snow in summer, and as rain in harvest, so honour is not seemly for a fool..."
 weight: 26
 ---
 

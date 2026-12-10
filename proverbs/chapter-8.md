@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 KJV | Read the Bible Online"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Read Proverbs 8 Online | Doth not wisdom cry? and understanding put forth her voice...
+description: "Proverbs 8 (KJV): Doth not wisdom cry? and understanding put forth her voice..."
 weight: 8
 ---
 

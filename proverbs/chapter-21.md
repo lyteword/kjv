@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 21 KJV | Read the Bible Online"
+title: "Proverbs 21"
 linkTitle: "21"
-description: >
-  Read Proverbs 21 Online | The king’s heart *is* in the hand of the LORD, *as* the rivers of water: he turneth it whithersoever he will...
+description: "Proverbs 21 (KJV): The king’s heart is in the hand of the LORD, as the rivers of water: he turneth it whithersoever he will..."
 weight: 21
 ---
 

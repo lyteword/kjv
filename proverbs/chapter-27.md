@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 27 KJV | Read the Bible Online"
+title: "Proverbs 27"
 linkTitle: "27"
-description: >
-  Read Proverbs 27 Online | Boast not thyself of to morrow; for thou knowest not what a day may bring forth...
+description: "Proverbs 27 (KJV): Boast not thyself of to morrow; for thou knowest not what a day may bring forth..."
 weight: 27
 ---
 

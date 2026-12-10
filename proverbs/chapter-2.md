@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 2 KJV | Read the Bible Online"
+title: "Proverbs 2"
 linkTitle: "2"
-description: >
-  Read Proverbs 2 Online | My son, if thou wilt receive my words, and hide my commandments with thee...
+description: "Proverbs 2 (KJV): My son, if thou wilt receive my words, and hide my commandments with thee..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 18 KJV | Read the Bible Online"
+title: "Proverbs 18"
 linkTitle: "18"
-description: >
-  Read Proverbs 18 Online | Through desire a man, having separated himself, seeketh *and* intermeddleth with all wisdom...
+description: "Proverbs 18 (KJV): Through desire a man, having separated himself, seeketh and intermeddleth with all wisdom..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 24 KJV | Read the Bible Online"
+title: "Proverbs 24"
 linkTitle: "24"
-description: >
-  Read Proverbs 24 Online | Be not thou envious against evil men, neither desire to be with them...
+description: "Proverbs 24 (KJV): Be not thou envious against evil men, neither desire to be with them..."
 weight: 24
 ---
 

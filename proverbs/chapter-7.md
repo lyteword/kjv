@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 7 KJV | Read the Bible Online"
+title: "Proverbs 7"
 linkTitle: "7"
-description: >
-  Read Proverbs 7 Online | My son, keep my words, and lay up my commandments with thee...
+description: "Proverbs 7 (KJV): My son, keep my words, and lay up my commandments with thee..."
 weight: 7
 ---
 

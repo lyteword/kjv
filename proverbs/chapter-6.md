@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 6 KJV | Read the Bible Online"
+title: "Proverbs 6"
 linkTitle: "6"
-description: >
-  Read Proverbs 6 Online | My son, if thou be surety for thy friend, *if* thou hast stricken thy hand with a stranger...
+description: "Proverbs 6 (KJV): My son, if thou be surety for thy friend, if thou hast stricken thy hand with a stranger..."
 weight: 6
 ---
 

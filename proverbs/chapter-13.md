@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 13 KJV | Read the Bible Online"
+title: "Proverbs 13"
 linkTitle: "13"
-description: >
-  Read Proverbs 13 Online | A wise son *heareth* his father’s instruction: but a scorner heareth not rebuke...
+description: "Proverbs 13 (KJV): A wise son heareth his father’s instruction: but a scorner heareth not rebuke..."
 weight: 13
 ---
 
