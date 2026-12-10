@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 2 KJV | Read the Bible Online"
+title: "2 Chronicles 2"
 linkTitle: "2"
-description: >
-  Read 2 Chronicles 2 Online | And Solomon determined to build an house for the name of the LORD, and an house for his kingdom...
+description: "2 Chronicles 2 (KJV): And Solomon determined to build an house for the name of the LORD, and an house for his kingdom..."
 weight: 2
 ---
 

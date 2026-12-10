@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 8 KJV | Read the Bible Online"
+title: "2 Chronicles 8"
 linkTitle: "8"
-description: >
-  Read 2 Chronicles 8 Online | And it came to pass at the end of twenty years, wherein Solomon had built the house of the LORD, and his own house...
+description: "2 Chronicles 8 (KJV): And it came to pass at the end of twenty years, wherein Solomon had built the house of the LORD, and his own house..."
 weight: 8
 ---
 

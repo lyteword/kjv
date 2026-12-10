@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 20 KJV | Read the Bible Online"
+title: "2 Chronicles 20"
 linkTitle: "20"
-description: >
-  Read 2 Chronicles 20 Online | It came to pass after this also, *that* the children of Moab, and the children of Ammon, and with them *other* beside the Ammonites, came against Jehoshaphat to battle...
+description: "2 Chronicles 20 (KJV): It came to pass after this also, that the children of Moab, and the children of Ammon, and with them other beside the Ammonites, came against Jehoshaphat to battle..."
 weight: 20
 ---
 
