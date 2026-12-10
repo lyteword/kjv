@@ -1,8 +1,7 @@
 ---
-title: "Judges 14 KJV | Read the Bible Online"
+title: "Judges 14"
 linkTitle: "14"
-description: >
-  Read Judges 14 Online | And Samson went down to Timnath, and saw a woman in Timnath of the daughters of the Philistines...
+description: "Judges 14 (KJV): And Samson went down to Timnath, and saw a woman in Timnath of the daughters of the Philistines..."
 weight: 14
 ---
 

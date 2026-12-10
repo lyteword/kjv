@@ -1,8 +1,7 @@
 ---
-title: "Judges 13 KJV | Read the Bible Online"
+title: "Judges 13"
 linkTitle: "13"
-description: >
-  Read Judges 13 Online | And the children of Israel did evil again in the sight of the LORD; and the LORD delivered them into the hand of the Philistines forty years...
+description: "Judges 13 (KJV): And the children of Israel did evil again in the sight of the LORD; and the LORD delivered them into the hand of the Philistines forty years..."
 weight: 13
 ---
 

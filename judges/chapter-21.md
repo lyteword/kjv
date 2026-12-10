@@ -1,8 +1,7 @@
 ---
-title: "Judges 21 KJV | Read the Bible Online"
+title: "Judges 21"
 linkTitle: "21"
-description: >
-  Read Judges 21 Online | Now the men of Israel had sworn in Mizpeh, saying, There shall not any of us give his daughter unto Benjamin to wife...
+description: "Judges 21 (KJV): Now the men of Israel had sworn in Mizpeh, saying, There shall not any of us give his daughter unto Benjamin to wife..."
 weight: 21
 ---
 

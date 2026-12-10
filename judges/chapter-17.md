@@ -1,8 +1,7 @@
 ---
-title: "Judges 17 KJV | Read the Bible Online"
+title: "Judges 17"
 linkTitle: "17"
-description: >
-  Read Judges 17 Online | And there was a man of mount Ephraim, whose name *was* Micah...
+description: "Judges 17 (KJV): And there was a man of mount Ephraim, whose name was Micah..."
 weight: 17
 ---
 
