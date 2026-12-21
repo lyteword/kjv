@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying source edition using these metadata."
+type: dataset
+title: "The Holy Bible: King James Version (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/kjv"
+url: "https://github.com/lyteword/kjv"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - king-james-version
+  - kjv
+  - authorized-version
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Holy Bible, Containing the Old and New Testaments: Translated out of the Original Tongues (King James / Authorized Version, Oxford Standard Edition)"
+    authors:
+      - name: "Church of England Translators"
+      - family-names: "Blayney"
+        given-names: "Benjamin"
+    year: 1769
+    publisher:
+      name: "Oxford University Press"
+      city: "Oxford"
+    notes: "First published in London by Robert Barker in 1611; follows the 1769 Oxford standardized revision by Benjamin Blayney (66-book Protestant canon, excluding Apocrypha). Root preface.md reproduces the 1611 Epistle Dedicatory and The Translators to the Reader from the 1833 Oxford exact reprint. CCEL LCCN BS185."
+  - type: data
+    title: "King James (Authorized) Version (eng-kjv2006)"
+    authors:
+      - name: "eBible.org"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=eng-kjv2006"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions of the 1769 standardized protocanonical KJV text (Strong's numbers removed)."
